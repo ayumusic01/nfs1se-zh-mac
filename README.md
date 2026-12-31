@@ -21,20 +21,23 @@ tools/build_bilingual_qfs.py, *_specs.py       双语旁注渲染与逐页手工
 tools/auto_bilingual.py, bilingual_maps.py,
 tools/bilingual_control.py                     自动排版、15 张地图、比赛类型与赛道卡片
 tools/launcher_zh.c, package_app.py            独立启动器与 .app 打包
+tools/make_dmg.py                              带 Applications 拖放快捷方式的 DMG 打包
 scripts/build_bilingual.py                     一键重建全部双语资源
-scripts/build.sh                               从上游到成品 .app 的完整构建配方
+scripts/build.sh                               从上游到成品 .app / .dmg 的完整构建配方
 ```
 
 ## 构建
 
-前置条件：macOS（Apple Silicon）、Xcode Command Line Tools、Swift、Homebrew `sdl3` 3.4.22、以及**你自己合法持有的**《The Need for Speed SE》PC 版光盘数据；如需 App 图标，另需已安装的 Spirited Drive 的 `tnfs.icns`（也可用 `TNFS_ICNS` 指定任意图标）。
+前置条件：macOS（Apple Silicon）、Xcode Command Line Tools、Swift、以及**你自己合法持有的**《The Need for Speed SE》PC 版光盘数据；如需 App 图标，另需已安装的 Spirited Drive 的 `tnfs.icns`（也可用 `TNFS_ICNS` 指定任意图标）。脚本会自行下载 SDL3 3.4.22 源码并以 `CMAKE_OSX_DEPLOYMENT_TARGET=11.0` 编译，无需 Homebrew 的 `sdl3`。
 
 ```bash
 export NFSSE_CD=/path/to/your/NFSSE      # 已从自己的光盘提取的数据目录
 ./scripts/build.sh
 ```
 
-脚本会依次：拉取并 checkout 上游固定提交 → 应用引擎补丁 → 编译 `tnfs` → 编译 `qfs_tool` → 生成中文词典/字形/FFN → 重建 85 个双语资源包 → 打包并 ad-hoc 签名 `.app`。
+脚本会依次：拉取并 checkout 上游固定提交 → 应用引擎补丁 → 自编低系统版本 SDL3 → 编译 `tnfs` → 编译 `qfs_tool` → 生成中文词典/字形/FFN → 重建 85 个双语资源包 → 打包并 ad-hoc 签名 `.app` → 若已安装 `dmgbuild`、`pillow` 则打包带 `Applications` 拖放快捷方式的 `.dmg`。
+
+**跨机兼容性**：`tnfs`、启动器与内嵌 SDL3 均为 arm64 / `minos 11.0`（macOS 11+ Apple Silicon），`LC_RPATH` 仅含 `@executable_path/../Frameworks`，运行时自动在 `$HOME/Library/Application Support/NFSSE-ZH` 建立独立存档，不依赖构建机路径。因使用 ad-hoc 签名（无 Developer ID / 公证），经网络下载的副本首次打开需右键 →「打开」放行；Intel Mac 需另行编译 x86_64 并合成 universal 二进制。
 
 可覆盖的环境变量：
 
@@ -44,9 +47,12 @@ export NFSSE_CD=/path/to/your/NFSSE      # 已从自己的光盘提取的数据�
 | `SPIRITED_DRIVE_SRC` | `<repo>/upstream` | 上游源码检出目录 |
 | `UPSTREAM_REF` | `171620d` | 上游提交 |
 | `NFSSE_WORK` | `<repo>/work` | 中间产物与双语资源输出 |
-| `NFSSE_APP` | `<repo>/output/极品飞车SE 汉化版.app` | 成品路径 |
-| `SDL3_LIB` | `/opt/homebrew/opt/sdl3/lib/libSDL3.0.dylib` | SDL3 动态库 |
+| `NFSSE_APP` | `<repo>/output/极品飞车SE 汉化版.app` | 成品 `.app` 路径 |
+| `NFSSE_DMG` | `<repo>/output/极品飞车SE 汉化版.dmg` | 成品 `.dmg` 路径 |
+| `SDL3_VER` | `3.4.22` | 自编 SDL3 版本 |
+| `SDL3_LIB` | `<NFSSE_WORK>/sdl3-build/libSDL3.0.dylib` | 内嵌 SDL3 动态库 |
 | `TNFS_ICNS` | `/Applications/Spirited Drive.app/.../tnfs.icns` | App 图标 |
+| `NFSSE_TITLE_ART` | 空 | 可选：官方标题页原画，用于 DMG 背景角标 |
 
 运行时环境变量（写入 App 后仍可用 `tnfs` 命令行覆盖）：`TNFS_SMOOTH=0` 还原原版像素风，`=1` 仅平滑比赛帧（默认），`=2` 全平滑；`TNFS_RENDER_SCALE=3` 提高 3D 渲染倍率。
 

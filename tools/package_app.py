@@ -70,11 +70,20 @@ def main():
     dst_sdl = os.path.join(FRAMEWORKS, 'libSDL3.0.dylib')
     shutil.copy2(sdl, dst_sdl)
     run(['install_name_tool', '-id', '@rpath/libSDL3.0.dylib', dst_sdl])
-    run(['install_name_tool', '-change', sdl, '@rpath/libSDL3.0.dylib', os.path.join(MACOS, 'tnfs')])
-    run(['install_name_tool', '-add_rpath', '@executable_path/../Frameworks', os.path.join(MACOS, 'tnfs')])
+    bin_tnfs = os.path.join(MACOS, 'tnfs')
+    run(['install_name_tool', '-change', sdl, '@rpath/libSDL3.0.dylib', bin_tnfs])
+    # Remove any build-machine absolute rpath so the app never loads a host SDL3
+    dump = subprocess.check_output(['otool', '-l', bin_tnfs], text=True).splitlines()
+    for i, line in enumerate(dump):
+        if line.strip() == 'cmd LC_RPATH' and i + 2 < len(dump):
+            p = dump[i + 2].strip().split(' ', 1)[1].split(' (offset')[0]
+            if not p.startswith('@'):
+                run(['install_name_tool', '-delete_rpath', p, bin_tnfs])
+    run(['install_name_tool', '-add_rpath', '@executable_path/../Frameworks', bin_tnfs])
 
-    # 4. compile launcher
-    run(['clang', '-O2', '-o', os.path.join(MACOS, 'nfsse-zh'), f'{TOOLS}/launcher_zh.c'])
+    # 4. compile launcher (low deployment target for portability)
+    run(['clang', '-O2', '-mmacosx-version-min=11.0', '-o',
+         os.path.join(MACOS, 'nfsse-zh'), f'{TOOLS}/launcher_zh.c'])
 
     # 5. Info.plist
     info = {

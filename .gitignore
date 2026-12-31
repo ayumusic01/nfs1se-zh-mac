@@ -5,6 +5,7 @@ work/
 output/
 *.app/
 *.iso
+*.dmg
 *.FFN
 *.ffn
 *.bin
