@@ -1,0 +1,20 @@
+# Game data, upstream checkout, build and generated binaries are never committed
+cd/
+upstream/
+work/
+output/
+*.app/
+*.iso
+*.FFN
+*.ffn
+*.bin
+*.idx
+*.mask
+*.tsv
+*.o
+*.dylib
+tools/qfs_tool
+tools/zh_glyphs.bin
+tools/graver18_zh.ffn
+__pycache__/
+.DS_Store

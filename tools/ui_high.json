@@ -1,0 +1,4359 @@
+{
+ "!pal": [
+  "game/frontend/added_gallery_setup.c (array)",
+  "game/frontend/chat.c (array)",
+  "game/frontend/credits.c (array)",
+  "game/frontend/ea_lib.c (array)",
+  "game/frontend/frame_bench.c (array)",
+  "game/frontend/lunar_pause.c (array)",
+  "game/frontend/menu_glue.c (array)",
+  "game/frontend/screens.c (array)"
+ ],
+ "%.*s - %s changed": [
+  "game/frontend/replay_label.c (array)"
+ ],
+ "%.*s - needs %s": [
+  "game/frontend/replay_label.c (array)"
+ ],
+ "%.*s - not a replay": [
+  "game/frontend/replay_label.c (array)"
+ ],
+ "%.*s.RPX": [
+  "game/frontend/menu_glue_dialogs.c (array)"
+ ],
+ "%.1f kg/hp": [
+  "game/frontend/mech_figures.c (array)"
+ ],
+ "%.1f lb/hp": [
+  "game/frontend/mech_figures.c (array)"
+ ],
+ "%d (edition)": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "%d Ft": [
+  "game/frontend/stat_text.c (array)"
+ ],
+ "%d Hz": [
+  "game/frontend/graphics_own.c (array)",
+  "game/frontend/graphics_plus.c (array)"
+ ],
+ "%d LAP%s": [
+  "game/frontend/best_times_pages.c (array)",
+  "game/frontend/car_records_view.c (array)",
+  "game/frontend/card_marks.c (array)"
+ ],
+ "%d Lap race": [
+  "game/frontend/circuit_results.c (array)",
+  "game/frontend/standings.c (array)"
+ ],
+ "%d Rundenrennen": [
+  "game/frontend/circuit_results.c (array)",
+  "game/frontend/standings.c (array)"
+ ],
+ "%d cheats on": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "%d deg": [
+  "game/frontend/controls_plus.c (array)"
+ ],
+ "%d hp": [
+  "game/frontend/added_gallery_glue.c (array)",
+  "game/frontend/mech_figures.c (array)"
+ ],
+ "%d kg": [
+  "game/frontend/added_gallery_glue.c (array)",
+  "game/frontend/mech_figures.c (array)"
+ ],
+ "%d lb": [
+  "game/frontend/mech_figures.c (array)"
+ ],
+ "%d of %d on": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "%d.%dmph": [
+  "game/frontend/stat_text.c (array)",
+  "game/frontend/stat_text.c (array)"
+ ],
+ "%s (edition)": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "%s (host)": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "%s (not connected)": [
+  "game/frontend/controls_plus_private.h (array)"
+ ],
+ "%s hat das Rennen verlassen.": [
+  "game/frontend/net_texts.c (array)",
+  "game/frontend/net_texts.c (array)"
+ ],
+ "%s is %ux%u, not %dx%d": [
+  "game/frontend/added_card.c (array)"
+ ],
+ "%s ist gegangen. Beitritt offen.": [
+  "game/frontend/net_texts.c (array)",
+  "game/frontend/net_texts.c (array)"
+ ],
+ "%s left the race.": [
+  "game/frontend/net_texts.c (array)",
+  "game/frontend/net_texts.c (array)"
+ ],
+ "%s left. Others can join.": [
+  "game/frontend/net_texts.c (array)",
+  "game/frontend/net_texts.c (array)"
+ ],
+ "%s%d_R01.FAM": [
+  "game/frontend/track_page_glue.c (array)"
+ ],
+ "%s%s: RACE %d OF %d": [
+  "game/frontend/track_select.c (array)"
+ ],
+ "%s's race did not answer.": [
+  "game/frontend/net_texts.c (array)",
+  "game/frontend/net_texts.c (array)"
+ ],
+ "%s-%s laden ?": [
+  "game/frontend/replay_label.c (array)"
+ ],
+ "%s.RPL": [
+  "game/frontend/game_list.c (array)",
+  "game/frontend/save_files.c (array)"
+ ],
+ "%s.SAV": [
+  "game/frontend/game_list.c (array)"
+ ],
+ "%s/%ssupra.qfs": [
+  "game/frontend/menu_glue_setup.c (array)"
+ ],
+ "%s/%swinner.qfs": [
+  "game/frontend/menu_glue_setup.c (array)"
+ ],
+ "%s/skins/%s": [
+  "game/frontend/added_gallery_tints.c (array)"
+ ],
+ "%s: Verbindung verloren.": [
+  "game/frontend/net_texts.c (array)",
+  "game/frontend/net_texts.c (array)"
+ ],
+ "%s: connection lost.": [
+  "game/frontend/net_texts.c (array)",
+  "game/frontend/net_texts.c (array)"
+ ],
+ "%sconfig.dat": [
+  "game/frontend/game_file.c (array)"
+ ],
+ "%scontrol/%s": [
+  "game/frontend/central_draw.c (array)",
+  "game/frontend/central_draw.c (array)"
+ ],
+ "%scontrol/%s.qfs": [
+  "game/frontend/central_draw.c (array)",
+  "game/frontend/central_draw.c (array)"
+ ],
+ "%scontrol/tourny1": [
+  "game/frontend/central_draw.c (array)"
+ ],
+ "%scontrol/tourny2": [
+  "game/frontend/central_draw.c (array)"
+ ],
+ "%scontrol/tourny3": [
+  "game/frontend/central_draw.c (array)"
+ ],
+ "%ss Rennen antwortet nicht.": [
+  "game/frontend/net_texts.c (array)",
+  "game/frontend/net_texts.c (array)"
+ ],
+ "%ss Rennen beigetreten.": [
+  "game/frontend/net_texts.c (array)",
+  "game/frontend/net_texts.c (array)"
+ ],
+ "*.RPL": [
+  "game/frontend/game_list.c (array)"
+ ],
+ "*.SAV": [
+  "game/frontend/game_list.c (array)",
+  "game/frontend/game_list.c (array)"
+ ],
+ "*.png": [
+  "game/frontend/added_gallery_tints.c (array)"
+ ],
+ "*.rpl": [
+  "game/frontend/game_list.c (array)"
+ ],
+ ".RPL": [
+  "game/frontend/save_files.c (array)"
+ ],
+ ".qfs": [
+  "game/frontend/added_best_art_bank.c (array)",
+  "game/frontend/central_draw.c (array)",
+  "game/frontend/central_draw.c (array)",
+  "game/frontend/central_glue.c (array)"
+ ],
+ ".rpl": [
+  "game/frontend/menu_glue_dialogs.c (array)",
+  "game/frontend/save_files.c (array)"
+ ],
+ "1 cheat on": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "16bd": [
+  "game/frontend/audio_menu.c (array)"
+ ],
+ "16bl": [
+  "game/frontend/audio_menu.c (array)"
+ ],
+ "1SNd": [
+  "game/frontend/tgv_player.c (array)",
+  "game/frontend/tgv_player.c (array)"
+ ],
+ "1SNh": [
+  "game/frontend/tgv_player.c (array)",
+  "game/frontend/tgv_player.c (array)"
+ ],
+ "8bid": [
+  "game/frontend/audio_menu.c (array)"
+ ],
+ "8bil": [
+  "game/frontend/audio_menu.c (array)"
+ ],
+ "8bsd": [
+  "game/frontend/audio_menu.c (array)"
+ ],
+ "8bsl": [
+  "game/frontend/audio_menu.c (array)"
+ ],
+ "A Restomod '26 edition - %s - %s": [
+  "game/frontend/mode_choices.c (array)"
+ ],
+ "A again": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "A restomod of The Need for Speed SE": [
+  "game/frontend/boot_screen.c (array)"
+ ],
+ "ABC": [
+  "game/frontend/pad_keyboard.c (array)"
+ ],
+ "ABS: %s": [
+  "game/frontend/card_marks.c (array)"
+ ],
+ "Abbruch": [
+  "game/frontend/circuit_results.c (array)",
+  "game/frontend/results_screen.c (array)",
+  "game/frontend/track_results.c (array)"
+ ],
+ "All Tracks": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "Also sessions and races, with a random ID": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "Always": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "Andere Version": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Andere Version abgewiesen.": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Arl1": [
+  "game/frontend/net_host.c (array)"
+ ],
+ "Arl2": [
+  "game/frontend/net_host.c (array)"
+ ],
+ "Aro3": [
+  "game/frontend/central_draw.c (array)"
+ ],
+ "Aro4": [
+  "game/frontend/central_draw.c (array)"
+ ],
+ "Autd": [
+  "game/frontend/options_menu.c (array)"
+ ],
+ "Autl": [
+  "game/frontend/options_menu.c (array)"
+ ],
+ "Auto": [
+  "game/frontend/controls_plus_draw.c (array)",
+  "game/frontend/controls_plus_private.h (array)",
+  "game/frontend/graphics_own.c (array)",
+  "game/frontend/graphics_own.c (array)",
+  "game/frontend/graphics_plus.c (array)"
+ ],
+ "Auto (%s)": [
+  "game/frontend/controls_plus_draw.c (array)"
+ ],
+ "Auto: none connected": [
+  "game/frontend/controls_plus_private.h (array)"
+ ],
+ "Automatic": [
+  "game/frontend/added_gallery_draw.c (array)",
+  "game/frontend/menu_glue_setup.c (array)"
+ ],
+ "BEST TIME": [
+  "game/frontend/car_records_view.c (array)"
+ ],
+ "BY %s": [
+  "game/frontend/track_page_glue.c (call)"
+ ],
+ "Back in %s.": [
+  "game/frontend/link_mode.c (array)"
+ ],
+ "Backspace": [
+  "game/frontend/key_name.c (array)",
+  "game/frontend/key_name.c (array)"
+ ],
+ "Benutzer bricht Spiel ab": [
+  "game/frontend/next_segment.c (array)"
+ ],
+ "Best Times": [
+  "game/frontend/car_records_view.c (array)"
+ ],
+ "Best: %d%s": [
+  "game/frontend/tournament_pick.c (array)"
+ ],
+ "Bitte Namen Eingeben": [
+  "game/frontend/name_box.c (call)",
+  "game/frontend/name_box.c (array)"
+ ],
+ "Bol1": [
+  "game/frontend/audio_menu.c (array)"
+ ],
+ "Bol2": [
+  "game/frontend/audio_menu.c (array)"
+ ],
+ "Bol3": [
+  "game/frontend/audio_menu.c (array)"
+ ],
+ "Box1": [
+  "game/frontend/audio_menu.c (array)"
+ ],
+ "Box2": [
+  "game/frontend/audio_menu.c (array)"
+ ],
+ "Box3": [
+  "game/frontend/audio_menu.c (array)"
+ ],
+ "Brake": [
+  "game/frontend/controls_plus_private.h (array)"
+ ],
+ "Bytes & Rust": [
+  "game/frontend/boot_screen.c (array)",
+  "game/frontend/credits_pages.c (array)"
+ ],
+ "CHEATS": [
+  "game/frontend/best_times_pages.c (array)",
+  "game/frontend/records_route.c (array)"
+ ],
+ "CLASS": [
+  "game/frontend/best_times.c (array)"
+ ],
+ "CONNECT": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "CONNECTION TYPE": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Cacl": [
+  "game/frontend/net_host.c (array)"
+ ],
+ "Cancel": [
+  "game/frontend/added_gallery_draw.c (array)",
+  "game/frontend/menu_glue_setup.c (array)"
+ ],
+ "Cand": [
+  "game/frontend/controls_plus_draw.c (array)",
+  "game/frontend/extras_menu.c (array)",
+  "game/frontend/graphics_own.c (array)",
+  "game/frontend/menu_glue_network.c (array)",
+  "game/frontend/net_tiles.c (array)"
+ ],
+ "Canl": [
+  "game/frontend/controls_plus_draw.c (array)",
+  "game/frontend/extras_menu.c (array)",
+  "game/frontend/graphics_own.c (array)",
+  "game/frontend/menu_glue_network.c (array)",
+  "game/frontend/net_tiles.c (array)"
+ ],
+ "Cannot delete system replay": [
+  "game/frontend/game_list.c (array)"
+ ],
+ "Cannot replace system replay": [
+  "game/frontend/replay_box.c (array)"
+ ],
+ "Car Setup": [
+  "game/frontend/added_gallery_draw.c (call)",
+  "game/frontend/menu_glue_setup.c (call)"
+ ],
+ "Car Showcase": [
+  "game/frontend/added_gallery_draw.c (call)"
+ ],
+ "Center": [
+  "game/frontend/key_name.c (array)",
+  "game/frontend/key_name.c (array)"
+ ],
+ "Changed": [
+  "game/frontend/controls_plus_draw.c (array)"
+ ],
+ "Changing audio mode": [
+  "game/frontend/audio_menu.c (array)"
+ ],
+ "Cheats": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "Check the IP, the port, the key.": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Checks for new versions, anonymous counts": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "Class A": [
+  "game/frontend/tournament_pick.c (array)"
+ ],
+ "Class B": [
+  "game/frontend/tournament_pick.c (array)"
+ ],
+ "Class C": [
+  "game/frontend/tournament_pick.c (array)"
+ ],
+ "Close": [
+  "game/frontend/graphics_own.c (array)"
+ ],
+ "Code GPL-3.0-or-later": [
+  "game/frontend/credits_pages.c (array)"
+ ],
+ "Comd": [
+  "game/frontend/central_draw.c (array)"
+ ],
+ "Coml": [
+  "game/frontend/central_draw.c (array)",
+  "game/frontend/central_draw.c (array)"
+ ],
+ "Connect to IP...": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Connecting to server...": [
+  "game/frontend/link_game.c (array)"
+ ],
+ "Connecting...": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Connection Aborted": [
+  "game/frontend/link_game.c (array)",
+  "game/frontend/link_game.c (array)"
+ ],
+ "Connection Failed": [
+  "game/frontend/link_game.c (array)"
+ ],
+ "Connection Lost": [
+  "game/frontend/next_segment.c (array)"
+ ],
+ "Connection Terminated": [
+  "game/frontend/game_mode.c (array)",
+  "game/frontend/link_banner.c (array)",
+  "game/frontend/link_session.c (array)",
+  "game/frontend/menu_glue_dialogs.c (array)",
+  "game/frontend/title.c (array)"
+ ],
+ "Connection to the host lost.": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Console version": [
+  "game/frontend/showcase_variants.c (array)"
+ ],
+ "Content": [
+  "game/frontend/title_art.c (array)"
+ ],
+ "Continue": [
+  "game/frontend/tournament_pick.c (array)"
+ ],
+ "Controller": [
+  "game/frontend/controls_plus_draw.c (array)",
+  "game/frontend/controls_plus_draw.c (array)",
+  "game/frontend/controls_plus_private.h (array)"
+ ],
+ "Controls Setup": [
+  "game/frontend/title_art.c (array)"
+ ],
+ "Could not open the race.": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Create Game Failed": [
+  "game/frontend/link_game.c (array)"
+ ],
+ "Customize Spirited Drive": [
+  "game/frontend/title_art.c (array)"
+ ],
+ "DNF": [
+  "game/frontend/circuit_results.c (array)",
+  "game/frontend/results_screen.c (array)",
+  "game/frontend/track_results.c (array)"
+ ],
+ "DONE": [
+  "game/frontend/car_records_view.c (call)",
+  "game/frontend/car_records_view.c (array)",
+  "game/frontend/car_records_view.c (array)"
+ ],
+ "Dann Wagen w\\x84": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Default": [
+  "game/frontend/added_gallery_draw.c (call)",
+  "game/frontend/added_gallery_draw.c (array)",
+  "game/frontend/controls_plus_draw.c (call)",
+  "game/frontend/controls_plus_draw.c (array)"
+ ],
+ "Deine Adresse": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Delete game ?": [
+  "game/frontend/game_list.c (array)"
+ ],
+ "Delete replay ?": [
+  "game/frontend/game_list.c (array)"
+ ],
+ "Der Gastgeber hat das Spiel beendet.": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Der Warrior PTO E/2 ist das geheime Auto aus The Need for Speed. Er zeigt sich erst nach einem Turniersieg oder mit dem richtigen Code. ": [
+  "game/frontend/warrior_page.c (array)"
+ ],
+ "Dial": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "Different version": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Distance Fog": [
+  "game/frontend/graphics_own.c (array)"
+ ],
+ "Dond": [
+  "game/frontend/chat.c (array)",
+  "game/frontend/controls_plus_draw.c (array)",
+  "game/frontend/extras_menu.c (array)",
+  "game/frontend/graphics_own.c (array)",
+  "game/frontend/standings.c (array)"
+ ],
+ "Done": [
+  "game/frontend/added_gallery_draw.c (array)",
+  "game/frontend/menu_glue_setup.c (array)"
+ ],
+ "Donl": [
+  "game/frontend/chat.c (array)",
+  "game/frontend/controls_plus_draw.c (array)",
+  "game/frontend/extras_menu.c (array)",
+  "game/frontend/graphics_own.c (array)",
+  "game/frontend/standings.c (array)"
+ ],
+ "Driving": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "Du hast das Rennen verlassen.": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Du w\\x84": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "EA Seattle": [
+  "game/frontend/credits_pages.c (array)"
+ ],
+ "EASY": [
+  "game/frontend/record_conditions.c (array)"
+ ],
+ "ETAPPE %d": [
+  "game/frontend/results_screen.c (array)",
+  "game/frontend/standings.c (array)"
+ ],
+ "EVENING": [
+  "game/frontend/card_marks.c (array)"
+ ],
+ "Easy": [
+  "game/frontend/extras_menu.c (array)",
+  "game/frontend/extras_menu.c (array)",
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "Edition": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "End game ?": [
+  "game/frontend/next_segment.c (array)"
+ ],
+ "Evening": [
+  "game/frontend/track_select.c (array)"
+ ],
+ "Exit": [
+  "game/frontend/game_mode.c (array)",
+  "game/frontend/game_mode.c (array)"
+ ],
+ "Exit game ?": [
+  "game/frontend/central.c (array)",
+  "game/frontend/central_keys.c (array)"
+ ],
+ "Exit to system ?": [
+  "game/frontend/frontend_loop.c (array)",
+  "game/frontend/game_mode.c (array)",
+  "game/frontend/menu_glue_dialogs.c (array)"
+ ],
+ "FOG": [
+  "game/frontend/card_marks.c (array)"
+ ],
+ "Fades": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "Failed To Connect": [
+  "game/frontend/link_game.c (array)"
+ ],
+ "Far": [
+  "game/frontend/graphics_own.c (array)"
+ ],
+ "Field Of View": [
+  "game/frontend/graphics_own.c (array)"
+ ],
+ "Fill": [
+  "game/frontend/graphics_own.c (array)",
+  "game/frontend/graphics_plus.c (array)"
+ ],
+ "For the people at EA Canada": [
+  "game/frontend/credits_pages.c (array)"
+ ],
+ "Friends need your public": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Full": [
+  "game/frontend/extras_menu.c (array)",
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "Full Screen": [
+  "game/frontend/graphics_own.c (array)"
+ ],
+ "GALLERY": [
+  "game/frontend/added_gallery_draw.c (array)"
+ ],
+ "GENERAL": [
+  "game/frontend/added_gallery_draw.c (array)"
+ ],
+ "Game Created": [
+  "game/frontend/link_game.c (array)"
+ ],
+ "Game Mode": [
+  "game/frontend/extras_menu.c (array)",
+  "game/frontend/title_art.c (array)"
+ ],
+ "Game Version": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Game loaded successfully": [
+  "game/frontend/game_list.c (array)"
+ ],
+ "Game saved": [
+  "game/frontend/save_box.c (array)"
+ ],
+ "Gamepad": [
+  "game/frontend/controls_plus_draw.c (array)"
+ ],
+ "Gamepad only": [
+  "game/frontend/controls_plus.c (array)"
+ ],
+ "Graphics Detail": [
+  "game/frontend/title_art.c (array)"
+ ],
+ "HARD": [
+  "game/frontend/record_conditions.c (array)"
+ ],
+ "HISTORY": [
+  "game/frontend/added_gallery_draw.c (array)"
+ ],
+ "HOST IP": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "HOST IP is your LAN one:": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "HOST RACE": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Hard": [
+  "game/frontend/extras_menu.c (array)",
+  "game/frontend/extras_menu.c (array)",
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "Head-to-head": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "Hidden": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "Highlight": [
+  "game/frontend/replay_label.c (array)"
+ ],
+ "Host a race": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Host's": [
+  "game/frontend/extras_menu.c (array)",
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "Host: off": [
+  "game/frontend/menu_glue_setup.c (array)"
+ ],
+ "INTERNET": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "INVITE...": [
+  "game/frontend/net_texts.c (array)",
+  "game/frontend/net_texts.c (array)"
+ ],
+ "IP: your router shows it.": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Improved": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "Input test": [
+  "game/frontend/controls_plus_draw.c (array)"
+ ],
+ "Input test: D-pad leaves": [
+  "game/frontend/controls_plus_draw.c (array)"
+ ],
+ "Invalid IP. Example: 192.168.1.94": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Invalid port. Use: 1 to 65535.": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Invalid port. Use: 1024 to 65535.": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Invert FFB": [
+  "game/frontend/controls_plus_draw.c (array)"
+ ],
+ "Invitation copied to the clipboard.": [
+  "game/frontend/net_texts.c (array)",
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Ja": [
+  "game/frontend/yes_no_box.c (array)"
+ ],
+ "Join a race": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Join by address": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Joined %s's race.": [
+  "game/frontend/net_texts.c (array)",
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Joining %s's race...": [
+  "game/frontend/net_texts.c (array)",
+  "game/frontend/net_texts.c (array)"
+ ],
+ "KEY": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Kann system-weiderholung nicht ersetzen": [
+  "game/frontend/replay_box.c (array)"
+ ],
+ "Kann system-weiderholung nicht l%cschen": [
+  "game/frontend/game_list.c (array)"
+ ],
+ "Kein G\\x84ste-WLAN?": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Kein Hersteller, kein Testbericht, kein Film: nur ein violetter Keil mit Allradantrieb, Sechsganggetriebe und mehr Leistung als jeder ": [
+  "game/frontend/warrior_page.c (array)"
+ ],
+ "Kein Platz zum Zuschauen.": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Keine Adresse: IP oder IP:PORT.": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Keine Rennen": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Keine Zwischenablage.": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Keinen Netzwerk-Service gefunden.": [
+  "game/frontend/frontend_loop.c (array)"
+ ],
+ "Key:": [
+  "game/frontend/net_texts.c (array)",
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Keyboard": [
+  "game/frontend/controls_plus_draw.c (array)",
+  "game/frontend/controls_plus_draw.c (array)"
+ ],
+ "Kick this player out ?": [
+  "game/frontend/net_host.c (array)"
+ ],
+ "LAN": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "LENGTH %s": [
+  "game/frontend/track_page_glue.c (call)"
+ ],
+ "LESS CARS": [
+  "game/frontend/record_conditions.c (array)"
+ ],
+ "LOADREPLAY": [
+  "game/frontend/game_file.c (array)"
+ ],
+ "Laps": [
+  "game/frontend/track_page_glue.c (array)"
+ ],
+ "Level %d": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "Licence": [
+  "game/frontend/credits_pages.c (array)"
+ ],
+ "Light Effects": [
+  "game/frontend/graphics_own.c (array)"
+ ],
+ "Linear": [
+  "game/frontend/controls_plus_draw.c (array)"
+ ],
+ "Load %s %s ?": [
+  "game/frontend/replay_label.c (array)"
+ ],
+ "Load game ?": [
+  "game/frontend/game_list.c (array)"
+ ],
+ "Local Network on?": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Lokales Netzwerk?": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Lunar Springs": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "Lunar Springs Track": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "MECHANICAL": [
+  "game/frontend/added_gallery_draw.c (array)"
+ ],
+ "MIRROR": [
+  "game/frontend/card_marks.c (array)",
+  "game/frontend/records_route.c (array)"
+ ],
+ "MIXED": [
+  "game/frontend/record_conditions.c (array)"
+ ],
+ "MORE CARS": [
+  "game/frontend/record_conditions.c (array)"
+ ],
+ "MORNING": [
+  "game/frontend/card_marks.c (array)"
+ ],
+ "Made with": [
+  "game/frontend/credits_pages.c (array)"
+ ],
+ "Mand": [
+  "game/frontend/options_menu.c (array)"
+ ],
+ "Manl": [
+  "game/frontend/options_menu.c (array)"
+ ],
+ "Manual": [
+  "game/frontend/added_gallery_draw.c (array)",
+  "game/frontend/menu_glue_setup.c (array)"
+ ],
+ "Medium": [
+  "game/frontend/graphics_own.c (array)"
+ ],
+ "Mehrspieler": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Midday": [
+  "game/frontend/track_select.c (array)"
+ ],
+ "Mirror": [
+  "game/frontend/track_page_glue.c (array)",
+  "game/frontend/track_select.c (call)",
+  "game/frontend/track_select.c (array)",
+  "game/frontend/track_select.c (array)"
+ ],
+ "Miscellaneous": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "Mit IP verbinden...": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Modd": [
+  "game/frontend/central_draw.c (array)"
+ ],
+ "Modl": [
+  "game/frontend/central_draw.c (array)",
+  "game/frontend/central_draw.c (array)"
+ ],
+ "Morning": [
+  "game/frontend/track_select.c (array)"
+ ],
+ "Multiplayer": [
+  "game/frontend/extras_menu.c (array)",
+  "game/frontend/game_mode.c (array)",
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Multiplayer needs the standard edition": [
+  "game/frontend/edition_rules.c (array)"
+ ],
+ "NIGHT": [
+  "game/frontend/card_marks.c (array)"
+ ],
+ "NO CARS": [
+  "game/frontend/record_conditions.c (array)"
+ ],
+ "NO CHEATS": [
+  "game/frontend/best_times_pages.c (array)",
+  "game/frontend/records_route.c (array)"
+ ],
+ "NO COPS": [
+  "game/frontend/record_conditions.c (array)"
+ ],
+ "NONE": [
+  "game/frontend/controls_menu.c (array)"
+ ],
+ "NORMAL": [
+  "game/frontend/records_route.c (array)"
+ ],
+ "NOT SET": [
+  "game/frontend/controls_plus_private.h (array)"
+ ],
+ "NTRACKFM": [
+  "game/frontend/track_page_glue.c (array)"
+ ],
+ "Nein": [
+  "game/frontend/yes_no_box.c (array)"
+ ],
+ "Netd": [
+  "game/frontend/central_draw.c (array)"
+ ],
+ "Netl": [
+  "game/frontend/central_draw.c (array)",
+  "game/frontend/central_draw.c (array)"
+ ],
+ "Network not available.": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Network version": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Netzwerk nicht verf\\x81gbar.": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Netzwerkversion": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Neueste Version laden.": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Newl": [
+  "game/frontend/net_host.c (array)"
+ ],
+ "Nichts gefunden:": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Night": [
+  "game/frontend/track_page_glue.c (call)"
+ ],
+ "No": [
+  "game/frontend/tournament_pick.c (array)",
+  "game/frontend/yes_no_box.c (array)"
+ ],
+ "No cheats on": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "No clipboard here.": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "No controller found": [
+  "game/frontend/controls_plus_draw.c (array)"
+ ],
+ "No guest Wi-Fi?": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "No maker, no road test, no film: just a purple wedge with four-wheel drive, six gears and more power than any of the eight famous names. ": [
+  "game/frontend/warrior_page.c (array)"
+ ],
+ "No network services found.": [
+  "game/frontend/frontend_loop.c (array)"
+ ],
+ "No race at that address.": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "No races": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "No room to watch this race.": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "None found:": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Not a key: 16 letters and digits.": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Not an address: use IP or IP:PORT.": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Nothing is sent": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "OFF": [
+  "game/frontend/card_marks.c (array)"
+ ],
+ "OK": [
+  "game/frontend/pad_keyboard.c (array)"
+ ],
+ "ON": [
+  "game/frontend/card_marks.c (array)"
+ ],
+ "ORIGINAL": [
+  "game/frontend/record_conditions.c (array)"
+ ],
+ "Of1d": [
+  "game/frontend/options_menu.c (array)"
+ ],
+ "Of1l": [
+  "game/frontend/options_menu.c (array)"
+ ],
+ "Of2d": [
+  "game/frontend/options_menu.c (array)"
+ ],
+ "Of2l": [
+  "game/frontend/options_menu.c (array)"
+ ],
+ "Ofdd": [
+  "game/frontend/audio_menu.c (array)"
+ ],
+ "Ofdl": [
+  "game/frontend/audio_menu.c (array)"
+ ],
+ "Off": [
+  "game/frontend/controls_plus_draw.c (call)",
+  "game/frontend/controls_plus_draw.c (array)",
+  "game/frontend/extras_menu.c (array)",
+  "game/frontend/extras_menu.c (array)",
+  "game/frontend/extras_menu.c (array)",
+  "game/frontend/extras_menu.c (array)",
+  "game/frontend/extras_menu.c (array)",
+  "game/frontend/extras_menu.c (array)",
+  "game/frontend/extras_menu.c (array)",
+  "game/frontend/graphics_own.c (array)",
+  "game/frontend/graphics_own.c (array)",
+  "game/frontend/graphics_own.c (array)",
+  "game/frontend/graphics_own.c (array)",
+  "game/frontend/graphics_own.c (array)",
+  "game/frontend/graphics_own.c (array)",
+  "game/frontend/graphics_plus.c (array)",
+  "game/frontend/track_page_glue.c (array)",
+  "game/frontend/track_page_glue.c (array)",
+  "game/frontend/track_page_glue.c (array)",
+  "game/frontend/track_select.c (array)",
+  "game/frontend/track_select.c (array)"
+ ],
+ "Off (level 2)": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "Off (no Lunar)": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "Ofud": [
+  "game/frontend/audio_menu.c (array)"
+ ],
+ "Oful": [
+  "game/frontend/audio_menu.c (array)"
+ ],
+ "Ohne eigenen Wagen": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "On": [
+  "game/frontend/controls_plus_draw.c (call)",
+  "game/frontend/controls_plus_draw.c (array)",
+  "game/frontend/extras_menu.c (array)",
+  "game/frontend/extras_menu.c (array)",
+  "game/frontend/graphics_own.c (array)",
+  "game/frontend/graphics_own.c (array)",
+  "game/frontend/graphics_own.c (array)",
+  "game/frontend/graphics_own.c (array)",
+  "game/frontend/graphics_own.c (array)",
+  "game/frontend/graphics_plus.c (array)",
+  "game/frontend/track_page_glue.c (array)",
+  "game/frontend/track_page_glue.c (array)",
+  "game/frontend/track_page_glue.c (array)",
+  "game/frontend/track_select.c (array)",
+  "game/frontend/track_select.c (array)"
+ ],
+ "On (edition)": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "On (level)": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "On your router, forward": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "On1d": [
+  "game/frontend/options_menu.c (array)"
+ ],
+ "On1l": [
+  "game/frontend/options_menu.c (array)"
+ ],
+ "On2d": [
+  "game/frontend/options_menu.c (array)"
+ ],
+ "On2l": [
+  "game/frontend/options_menu.c (array)"
+ ],
+ "Ondd": [
+  "game/frontend/audio_menu.c (array)"
+ ],
+ "Ondl": [
+  "game/frontend/audio_menu.c (array)"
+ ],
+ "Only updates": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "Onud": [
+  "game/frontend/audio_menu.c (array)"
+ ],
+ "Onul": [
+  "game/frontend/audio_menu.c (array)"
+ ],
+ "Original": [
+  "game/frontend/controls_plus_draw.c (array)",
+  "game/frontend/extras_menu.c (array)",
+  "game/frontend/extras_menu.c (array)",
+  "game/frontend/extras_menu.c (array)",
+  "game/frontend/extras_menu.c (array)",
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "Original game": [
+  "game/frontend/credits_pages.c (array)"
+ ],
+ "Other version: not let in.": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Our data CC BY-SA 4.0": [
+  "game/frontend/credits_pages.c (array)"
+ ],
+ "PORT": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "PRESENTS": [
+  "game/frontend/boot_screen.c (array)"
+ ],
+ "PURSUIT": [
+  "game/frontend/record_conditions.c (array)"
+ ],
+ "Per Adresse beitreten": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Perspective Correction": [
+  "game/frontend/graphics_own.c (array)"
+ ],
+ "Pioneer Productions and EA Seattle": [
+  "game/frontend/credits_pages.c (array)"
+ ],
+ "Player": [
+  "game/frontend/config_dat.c (array)"
+ ],
+ "Player Overflow": [
+  "game/frontend/link_messages.c (array)"
+ ],
+ "Please Enter Name": [
+  "game/frontend/name_box.c (call)",
+  "game/frontend/name_box.c (array)"
+ ],
+ "Port:": [
+  "game/frontend/net_texts.c (array)",
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Power": [
+  "game/frontend/added_gallery_draw.c (array)"
+ ],
+ "Press a button or axis...": [
+  "game/frontend/controls_plus_private.h (array)"
+ ],
+ "Press a button or move an axis...": [
+  "game/frontend/controls_plus_private.h (array)"
+ ],
+ "Press a key...": [
+  "game/frontend/controls_plus_draw.c (array)"
+ ],
+ "Quit tournament ?": [
+  "game/frontend/central_glue.c (array)",
+  "game/frontend/central_keys.c (array)"
+ ],
+ "RAIN": [
+  "game/frontend/card_marks.c (array)"
+ ],
+ "RALLY": [
+  "game/frontend/card_marks.c (array)",
+  "game/frontend/records_route.c (array)"
+ ],
+ "RECORDS": [
+  "game/frontend/added_gallery_draw.c (array)"
+ ],
+ "REPLAY%d.RPL": [
+  "game/frontend/intro.c (array)"
+ ],
+ "REPLAY.RPL": [
+  "game/frontend/after_race.c (array)",
+  "game/frontend/after_race.c (array)",
+  "game/frontend/next_segment.c (array)",
+  "game/frontend/next_segment.c (array)"
+ ],
+ "REVERSE": [
+  "game/frontend/card_marks.c (array)",
+  "game/frontend/records_route.c (array)"
+ ],
+ "Ra1l": [
+  "game/frontend/central_draw.c (array)"
+ ],
+ "Ra2m": [
+  "game/frontend/central_draw.c (array)",
+  "game/frontend/central_draw.c (array)"
+ ],
+ "Ra3r": [
+  "game/frontend/central_draw.c (array)"
+ ],
+ "Race full. Watch it?": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Race open. Others can join now.": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Race screen": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "Racers:": [
+  "game/frontend/menu_glue_network.c (array)",
+  "game/frontend/net_host.c (call)",
+  "game/frontend/net_host.c (array)"
+ ],
+ "Races in your LAN": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Rally": [
+  "game/frontend/track_page_glue.c (array)",
+  "game/frontend/track_select.c (call)",
+  "game/frontend/track_select.c (array)",
+  "game/frontend/track_select.c (array)"
+ ],
+ "Refresh Rate": [
+  "game/frontend/graphics_own.c (array)"
+ ],
+ "Render Scale": [
+  "game/frontend/graphics_own.c (array)"
+ ],
+ "Render Threads": [
+  "game/frontend/graphics_own.c (array)"
+ ],
+ "Rennen beitreten": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Rennen er\\x94": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Rennen in deinem LAN": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Rennen konnte nicht er\\x94": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Rennen offen. Andere k\\x94nnen beitreten.": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Rennen voll. Zuschauen?": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Rennfahrer": [
+  "game/frontend/menu_glue_network.c (array)",
+  "game/frontend/net_host.c (call)",
+  "game/frontend/net_host.c (array)"
+ ],
+ "Replace game ?": [
+  "game/frontend/save_box.c (array)"
+ ],
+ "Replace replay ?": [
+  "game/frontend/replay_box.c (array)"
+ ],
+ "Replay": [
+  "game/frontend/replay_label.c (array)"
+ ],
+ "Replay saved": [
+  "game/frontend/replay_box.c (array)"
+ ],
+ "Restomod": [
+  "game/frontend/credits_pages.c (array)",
+  "game/frontend/replay_label.c (array)"
+ ],
+ "Restomod only": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "Restored": [
+  "game/frontend/replay_label.c (array)"
+ ],
+ "Return again": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "Reverse": [
+  "game/frontend/track_page_glue.c (array)",
+  "game/frontend/track_select.c (array)",
+  "game/frontend/track_select.c (array)"
+ ],
+ "SDL3": [
+  "game/frontend/credits_pages.c (array)"
+ ],
+ "SEARCH RACES": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "SEGMENT %d": [
+  "game/frontend/results_screen.c (array)",
+  "game/frontend/standings.c (array)"
+ ],
+ "SIMDATA/CARSPECS/TRAFFC.PBS": [
+  "game/frontend/added_gallery_glue.c (array)"
+ ],
+ "SNOW": [
+  "game/frontend/record_conditions.c (array)"
+ ],
+ "STORM": [
+  "game/frontend/card_marks.c (array)"
+ ],
+ "Same network?": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Save game as": [
+  "game/frontend/save_box.c (call)",
+  "game/frontend/save_box.c (array)"
+ ],
+ "Save replay as": [
+  "game/frontend/replay_box.c (call)",
+  "game/frontend/replay_box.c (array)"
+ ],
+ "Scaling": [
+  "game/frontend/graphics_own.c (array)"
+ ],
+ "Screen Format": [
+  "game/frontend/graphics_own.c (array)"
+ ],
+ "Searching...": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Selbes Netzwerk?": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Send": [
+  "game/frontend/chat.c (array)"
+ ],
+ "Senl": [
+  "game/frontend/chat.c (array)",
+  "game/frontend/chat.c (array)"
+ ],
+ "Shift": [
+  "game/frontend/pad_keyboard.c (array)"
+ ],
+ "Single Player": [
+  "game/frontend/game_mode.c (array)"
+ ],
+ "Single player": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "Single race": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "Soft": [
+  "game/frontend/extras_menu.c (array)",
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "Space": [
+  "game/frontend/pad_keyboard.c (array)"
+ ],
+ "Special Edition": [
+  "game/frontend/credits_pages.c (array)"
+ ],
+ "Spiel beenden ?": [
+  "game/frontend/next_segment.c (array)"
+ ],
+ "Spiel ersetzen ?": [
+  "game/frontend/save_box.c (array)"
+ ],
+ "Spiel erstellt": [
+  "game/frontend/link_game.c (array)"
+ ],
+ "Spiel gespeichert": [
+  "game/frontend/save_box.c (array)"
+ ],
+ "Spiel konnte nicht erstellt werden": [
+  "game/frontend/link_game.c (array)"
+ ],
+ "Spiel l%cschen ?": [
+  "game/frontend/game_list.c (array)"
+ ],
+ "Spiel laden ?": [
+  "game/frontend/game_list.c (array)"
+ ],
+ "Spiel speichern als": [
+  "game/frontend/save_box.c (call)",
+  "game/frontend/save_box.c (array)"
+ ],
+ "Spiel verlassen ?": [
+  "game/frontend/central.c (array)",
+  "game/frontend/central_keys.c (array)"
+ ],
+ "Spieler": [
+  "game/frontend/config_dat.c (array)"
+ ],
+ "Spieler ausschlie\\xe1": [
+  "game/frontend/net_host.c (array)"
+ ],
+ "Spielstand erfolgreich geladen": [
+  "game/frontend/game_list.c (array)"
+ ],
+ "Spielversion": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Start again": [
+  "game/frontend/tournament_pick.c (array)"
+ ],
+ "Steering": [
+  "game/frontend/controls_plus_private.h (array)"
+ ],
+ "Stock": [
+  "game/frontend/replay_label.c (array)"
+ ],
+ "Strecke bereits fertiggestellt": [
+  "game/frontend/central_select.c (array)"
+ ],
+ "Strecke des Hosts unbekannt": [
+  "game/frontend/link_banner.c (array)"
+ ],
+ "Successfully connected": [
+  "game/frontend/link_game.c (array)"
+ ],
+ "Suche...": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "TC: %s": [
+  "game/frontend/card_marks.c (array)"
+ ],
+ "TGVf": [
+  "game/frontend/tgv_player.c (array)"
+ ],
+ "TGVk": [
+  "game/frontend/tgv_player.c (array)"
+ ],
+ "TNFSREC1": [
+  "game/frontend/records_import.c (array)"
+ ],
+ "TNFS_FAKE_PANEL_PLAYERS": [
+  "game/frontend/central_glue.c (array)"
+ ],
+ "TNFS_INPUT_SCRIPT": [
+  "game/frontend/central_glue.c (array)"
+ ],
+ "TNFS_MUSIC": [
+  "game/frontend/config.c (array)"
+ ],
+ "TNFS_OPEN_SETTINGS": [
+  "game/frontend/central_glue.c (array)"
+ ],
+ "TOP SPEED": [
+  "game/frontend/car_records_view.c (array)"
+ ],
+ "TOURNAMENT - ": [
+  "game/frontend/track_select.c (array)"
+ ],
+ "TRACK": [
+  "game/frontend/car_records_view.c (array)"
+ ],
+ "Tab": [
+  "game/frontend/key_name.c (array)",
+  "game/frontend/key_name.c (array)"
+ ],
+ "Texture Filter": [
+  "game/frontend/graphics_own.c (array)"
+ ],
+ "The Need for Speed SE (1996) is (c) Electronic Arts.  GPL-3.0": [
+  "game/frontend/boot_screen.c (array)",
+  "game/frontend/credits_pages.c (array)"
+ ],
+ "The Warrior PTO E/2 is the secret car of The Need for Speed. It stays out of sight until you win a tournament or know the right code. ": [
+  "game/frontend/warrior_page.c (array)"
+ ],
+ "The host closed the game.": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "The host's track is not in this version": [
+  "game/frontend/link_banner.c (array)"
+ ],
+ "Then pick your car": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "They built it in 1996.": [
+  "game/frontend/credits_pages.c (array)"
+ ],
+ "Throttle": [
+  "game/frontend/controls_plus_private.h (array)"
+ ],
+ "Time trial": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "Tournament needs the stock cars and tracks": [
+  "game/frontend/edition_rules.c (array)"
+ ],
+ "Track already completed": [
+  "game/frontend/central_select.c (array)"
+ ],
+ "Track length": [
+  "game/frontend/track_page_glue.c (call)"
+ ],
+ "Type the host's IP first.": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Ultra": [
+  "game/frontend/graphics_own.c (array)",
+  "game/frontend/graphics_plus.c (call)"
+ ],
+ "Unlocks and mods": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "Unofficial. Not affiliated with Electronic Arts": [
+  "game/frontend/boot_screen.c (array)",
+  "game/frontend/credits_pages.c (array)"
+ ],
+ "Update to the latest.": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Usage ID: %s": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "Usage data": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "User Aborting Game": [
+  "game/frontend/next_segment.c (array)"
+ ],
+ "Verbinde an Server...": [
+  "game/frontend/link_game.c (array)"
+ ],
+ "Verbinde mit %ss Rennen...": [
+  "game/frontend/net_texts.c (array)",
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Verbinden fehlgeschlagen": [
+  "game/frontend/link_game.c (array)"
+ ],
+ "Verbindung abgebrochen": [
+  "game/frontend/game_mode.c (array)",
+  "game/frontend/link_banner.c (array)",
+  "game/frontend/link_game.c (array)",
+  "game/frontend/link_game.c (array)",
+  "game/frontend/link_session.c (array)",
+  "game/frontend/menu_glue_dialogs.c (array)",
+  "game/frontend/title.c (array)"
+ ],
+ "Verbindung fehlgeschlagen": [
+  "game/frontend/link_game.c (array)"
+ ],
+ "Verbindung hergestellt": [
+  "game/frontend/link_game.c (array)"
+ ],
+ "Verbindung unterbrochen": [
+  "game/frontend/next_segment.c (array)"
+ ],
+ "Verbindung zum Gastgeber verloren.": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "View Distance": [
+  "game/frontend/graphics_own.c (array)"
+ ],
+ "Viewer Overflow": [
+  "game/frontend/link_messages.c (array)"
+ ],
+ "WARRIOR": [
+  "game/frontend/best_times.c (array)"
+ ],
+ "WET": [
+  "game/frontend/record_conditions.c (array)"
+ ],
+ "Waiting for other players": [
+  "game/frontend/next_segment.c (array)"
+ ],
+ "Waiting for other players...": [
+  "game/frontend/link_game.c (array)"
+ ],
+ "Warrior Rival Car": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "Warte auf andere Spieler": [
+  "game/frontend/next_segment.c (array)"
+ ],
+ "Warte auf andere Spieler...": [
+  "game/frontend/link_game.c (array)"
+ ],
+ "Watch a race": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "We kept it running.": [
+  "game/frontend/credits_pages.c (array)"
+ ],
+ "Weather": [
+  "game/frontend/track_page_glue.c (array)",
+  "game/frontend/track_select.c (array)",
+  "game/frontend/track_select.c (array)"
+ ],
+ "Wechsle audio-modus": [
+  "game/frontend/audio_menu.c (array)"
+ ],
+ "Weiderholung l%cschen ?": [
+  "game/frontend/game_list.c (array)"
+ ],
+ "Weight": [
+  "game/frontend/added_gallery_draw.c (array)"
+ ],
+ "Weight/power": [
+  "game/frontend/added_gallery_draw.c (array)"
+ ],
+ "Wettkampf beenden ?": [
+  "game/frontend/central_glue.c (array)",
+  "game/frontend/central_keys.c (array)"
+ ],
+ "What PTO E/2 means, the game never says.": [
+  "game/frontend/warrior_page.c (array)"
+ ],
+ "Wheel": [
+  "game/frontend/controls_plus_draw.c (array)"
+ ],
+ "Wheel only": [
+  "game/frontend/controls_plus.c (array)"
+ ],
+ "Whole": [
+  "game/frontend/graphics_own.c (array)",
+  "game/frontend/graphics_plus.c (array)"
+ ],
+ "Wiederholung ersetzen ?": [
+  "game/frontend/replay_box.c (array)"
+ ],
+ "Wiederholung gespeichert": [
+  "game/frontend/replay_box.c (array)"
+ ],
+ "Wiederholung speichern als": [
+  "game/frontend/replay_box.c (call)",
+  "game/frontend/replay_box.c (array)"
+ ],
+ "Windows: private network?": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Windows: privates Netzwerk?": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Without a car": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Yes": [
+  "game/frontend/tournament_pick.c (array)",
+  "game/frontend/yes_no_box.c (array)"
+ ],
+ "You choose the track": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "You left the race.": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Your address": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "Zur%cck zum system ?": [
+  "game/frontend/frontend_loop.c (array)",
+  "game/frontend/game_mode.c (array)",
+  "game/frontend/menu_glue_dialogs.c (array)"
+ ],
+ "Zur\\x81": [
+  "game/frontend/link_mode.c (array)"
+ ],
+ "Zuschauen": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "_mask.png": [
+  "game/frontend/added_gallery_tints.c (array)"
+ ],
+ "acc1": [
+  "game/frontend/showcase_figures.c (array)"
+ ],
+ "accl": [
+  "game/frontend/showcase_figures.c (array)"
+ ],
+ "address": [
+  "game/frontend/boot_quant.c (array)",
+  "game/frontend/boot_relief_ops.c (array)"
+ ],
+ "alpi": [
+  "game/frontend/results_screen.c (array)",
+  "game/frontend/track_results.c (array)"
+ ],
+ "an added car's card": [
+  "game/frontend/added_card_glue.c (array)"
+ ],
+ "an added car's rival card": [
+  "game/frontend/added_card_glue.c (array)"
+ ],
+ "and contributors": [
+  "game/frontend/credits_pages.c (array)"
+ ],
+ "and for everyone who still plays it": [
+  "game/frontend/credits_pages.c (array)"
+ ],
+ "at the first boot picture": [
+  "game/frontend/boot_screen_glue.c (array)"
+ ],
+ "auto": [
+  "game/frontend/usage_race.c (array)"
+ ],
+ "bgnd": [
+  "game/frontend/after_race.c (array)",
+  "game/frontend/central_draw.c (array)",
+  "game/frontend/central_options_text.c (array)",
+  "game/frontend/chat.c (array)",
+  "game/frontend/check_options.c (array)",
+  "game/frontend/menu_glue.c (array)",
+  "game/frontend/next_segment.c (array)",
+  "game/frontend/screens.c (array)",
+  "game/frontend/track_page_row.c (array)"
+ ],
+ "bra1": [
+  "game/frontend/showcase_figures.c (array)"
+ ],
+ "brak": [
+  "game/frontend/showcase_figures.c (array)"
+ ],
+ "by %s": [
+  "game/frontend/added_gallery.c (array)"
+ ],
+ "cakd": [
+  "game/frontend/controls_menu.c (array)"
+ ],
+ "cakl": [
+  "game/frontend/controls_menu.c (array)"
+ ],
+ "canl": [
+  "game/frontend/central_draw.c (array)",
+  "game/frontend/graphics_plus.c (array)"
+ ],
+ "car": [
+  "game/frontend/mode_choices.c (array)"
+ ],
+ "card.png": [
+  "game/frontend/added_card.c (array)",
+  "game/frontend/added_card_glue.c (array)",
+  "game/frontend/added_gallery_glue.c (array)"
+ ],
+ "chad": [
+  "game/frontend/after_race.c (array)",
+  "game/frontend/next_segment.c (array)"
+ ],
+ "chal": [
+  "game/frontend/central_draw.c (array)",
+  "game/frontend/central_draw.c (array)"
+ ],
+ "cham": [
+  "game/frontend/central_draw.c (array)"
+ ],
+ "chas": [
+  "game/frontend/showcase_figures.c (array)"
+ ],
+ "check/chconset.inv": [
+  "game/frontend/controls_menu.c (array)",
+  "game/frontend/controls_menu.c (array)"
+ ],
+ "check/chconset.qfs": [
+  "game/frontend/controls_menu.c (array)"
+ ],
+ "check/chkmenu.inv": [
+  "game/frontend/next_segment.c (array)"
+ ],
+ "check/chkmenu.qfs": [
+  "game/frontend/next_segment.c (array)"
+ ],
+ "check/chkopts.inv": [
+  "game/frontend/check_options.c (array)"
+ ],
+ "check/chkopts.qfs": [
+  "game/frontend/check_options.c (array)"
+ ],
+ "check/finmenu.inv": [
+  "game/frontend/after_race.c (array)"
+ ],
+ "check/finmenu.qfs": [
+  "game/frontend/after_race.c (array)"
+ ],
+ "check/graphics.fsh": [
+  "game/frontend/graphics_menu.c (array)",
+  "game/frontend/graphics_own.c (array)"
+ ],
+ "check/graphics.inv": [
+  "game/frontend/graphics_menu.c (array)",
+  "game/frontend/graphics_own.c (array)"
+ ],
+ "check/loadanim.qfs": [
+  "game/frontend/game_list.c (array)"
+ ],
+ "check/loadsave.inv": [
+  "game/frontend/load_save.c (array)",
+  "game/frontend/load_save2.c (array)"
+ ],
+ "check/loadsave.qfs": [
+  "game/frontend/load_save.c (array)",
+  "game/frontend/load_save2.c (array)"
+ ],
+ "city": [
+  "game/frontend/results_screen.c (array)",
+  "game/frontend/track_results.c (array)"
+ ],
+ "ck in %s.": [
+  "game/frontend/link_mode.c (array)"
+ ],
+ "coas": [
+  "game/frontend/results_screen.c (array)",
+  "game/frontend/track_results.c (array)"
+ ],
+ "con1_A16.eas": [
+  "game/frontend/results_screen.c (array)"
+ ],
+ "con1_B16.eas": [
+  "game/frontend/circuit_results.c (array)",
+  "game/frontend/track_results.c (array)"
+ ],
+ "con1_C16.eas": [
+  "game/frontend/track_results.c (array)"
+ ],
+ "con2_A16.eas": [
+  "game/frontend/results_screen.c (array)"
+ ],
+ "con2_B16.eas": [
+  "game/frontend/circuit_results.c (array)",
+  "game/frontend/track_results.c (array)"
+ ],
+ "con2_D16.eas": [
+  "game/frontend/track_results.c (array)"
+ ],
+ "con4_A16.eas": [
+  "game/frontend/best_totals_screen.c (array)"
+ ],
+ "con4_B16.eas": [
+  "game/frontend/results_screen.c (array)"
+ ],
+ "con4_C16.eas": [
+  "game/frontend/track_results.c (array)"
+ ],
+ "con4_D16.eas": [
+  "game/frontend/best_totals_screen.c (array)"
+ ],
+ "con4_E16.eas": [
+  "game/frontend/best_totals_screen.c (array)"
+ ],
+ "con4_F16.eas": [
+  "game/frontend/track_results.c (array)"
+ ],
+ "con4_G16.eas": [
+  "game/frontend/best_totals_screen.c (array)"
+ ],
+ "con4_f16.eas": [
+  "game/frontend/circuit_results.c (array)"
+ ],
+ "con6_E16.eas": [
+  "game/frontend/track_results.c (array)"
+ ],
+ "con6_F16.eas": [
+  "game/frontend/track_results.c (array)"
+ ],
+ "con7_G16.eas": [
+  "game/frontend/track_results.c (array)"
+ ],
+ "con7_H16.eas": [
+  "game/frontend/track_results.c (array)"
+ ],
+ "con8_G16.eas": [
+  "game/frontend/track_results.c (array)"
+ ],
+ "con8_H16.eas": [
+  "game/frontend/track_results.c (array)"
+ ],
+ "config": [
+  "game/frontend/game_file.c (array)"
+ ],
+ "config.dat": [
+  "game/frontend/records_import.c (array)"
+ ],
+ "control/central.qfs": [
+  "game/frontend/boot_relief_glue.c (array)",
+  "game/frontend/item_art.c (array)",
+  "game/frontend/menu_glue_network.c (array)",
+  "game/frontend/title_art.c (array)"
+ ],
+ "control/chat.qfs": [
+  "game/frontend/chat.c (array)"
+ ],
+ "control/dia1.qfs": [
+  "game/frontend/boot_relief_glue.c (array)"
+ ],
+ "control/dia2.qfs": [
+  "game/frontend/menu_glue_network.c (array)"
+ ],
+ "control/gamemod2.qfs": [
+  "game/frontend/config_bgnd.c (array)"
+ ],
+ "control/gamemode.qfs": [
+  "game/frontend/config_bgnd.c (array)",
+  "game/frontend/item_art.c (array)",
+  "game/frontend/menu_glue.c (array)",
+  "game/frontend/title_art.c (array)"
+ ],
+ "control/tourny1.qfs": [
+  "game/frontend/menu_glue_network.c (array)"
+ ],
+ "control/tourny2.qfs": [
+  "game/frontend/menu_glue_network.c (array)"
+ ],
+ "control/war1.qfs": [
+  "game/frontend/added_card_glue.c (array)",
+  "game/frontend/added_gallery_glue.c (array)"
+ ],
+ "control/war2.qfs": [
+  "game/frontend/added_card_glue.c (array)"
+ ],
+ "cop%d.tgv": [
+  "game/frontend/cop_stop.c (array)"
+ ],
+ "core/formats/fsh.h": [
+  "game/frontend/graphics_own.c (array)"
+ ],
+ "core/formats/qfs.h": [
+  "game/frontend/tgv_frame.c (array)"
+ ],
+ "credits.fsh": [
+  "game/frontend/credits.c (array)",
+  "game/frontend/credits_pages_glue.c (array)"
+ ],
+ "credits_relief": [
+  "game/frontend/credits_pages_glue.c (array)"
+ ],
+ "dawn": [
+  "game/frontend/usage_race.c (array)"
+ ],
+ "der acht anderen. Was PTO E/2 bedeutet, sagt das Spiel nicht.": [
+  "game/frontend/warrior_page.c (array)"
+ ],
+ "difficulty": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "dnf": [
+  "game/frontend/usage_race.c (array)"
+ ],
+ "dond": [
+  "game/frontend/best_totals_screen.c (array)",
+  "game/frontend/circuit_results.c (array)",
+  "game/frontend/lap_times.c (array)",
+  "game/frontend/results_screen.c (array)",
+  "game/frontend/showcase_figures.c (array)",
+  "game/frontend/showcase_pages.c (array)",
+  "game/frontend/track_results.c (array)"
+ ],
+ "donl": [
+  "game/frontend/best_totals_screen.c (array)",
+  "game/frontend/circuit_results.c (array)",
+  "game/frontend/gallery_layout.c (array)",
+  "game/frontend/graphics_plus.c (array)",
+  "game/frontend/lap_times.c (array)",
+  "game/frontend/results_screen.c (array)",
+  "game/frontend/showcase_figures.c (array)",
+  "game/frontend/showcase_pages.c (array)",
+  "game/frontend/track_results.c (array)"
+ ],
+ "driv": [
+  "game/frontend/showcase_figures.c (array)"
+ ],
+ "dusk": [
+  "game/frontend/usage_race.c (array)"
+ ],
+ "easy": [
+  "game/frontend/usage_race.c (array)"
+ ],
+ "en?": [
+  "game/frontend/net_host.c (array)"
+ ],
+ "engn": [
+  "game/frontend/showcase_figures.c (array)"
+ ],
+ "eved": [
+  "game/frontend/track_select_data.h (array)"
+ ],
+ "evel": [
+  "game/frontend/track_page_row.c (array)",
+  "game/frontend/track_select_data.h (array)"
+ ],
+ "extra_liveries": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "extras": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "fVGT": [
+  "game/frontend/tgv_player.c (array)"
+ ],
+ "failed": [
+  "game/frontend/link_central.c (array)"
+ ],
+ "ffnen": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "ffnet werden.": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "find": [
+  "game/frontend/lap_times.c (array)"
+ ],
+ "finished": [
+  "game/frontend/usage_race.c (array)"
+ ],
+ "finl": [
+  "game/frontend/lap_times.c (array)"
+ ],
+ "fog": [
+  "game/frontend/usage_race.c (array)"
+ ],
+ "for friends on the LAN.": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "formats/car_paint.h": [
+  "game/frontend/added_gallery_tints.c (array)",
+  "game/frontend/warrior_page.h (array)"
+ ],
+ "formats/edition_ini.h": [
+  "game/frontend/car_list.h (array)",
+  "game/frontend/central.h (array)",
+  "game/frontend/edition_rules.h (array)",
+  "game/frontend/extras_menu.h (array)",
+  "game/frontend/track_select.h (array)",
+  "game/frontend/unlock_level.h (array)"
+ ],
+ "formats/fsh.h": [
+  "game/frontend/added_best_art.c (array)",
+  "game/frontend/added_card_glue.c (array)",
+  "game/frontend/added_gallery_glue.c (array)",
+  "game/frontend/added_gallery_setup.c (array)",
+  "game/frontend/boot_relief_glue.c (array)",
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/central_options_text.c (array)",
+  "game/frontend/config_bgnd.c (array)",
+  "game/frontend/credits_pages_glue.c (array)",
+  "game/frontend/ea_lib.c (array)",
+  "game/frontend/gallery_layout.c (array)",
+  "game/frontend/menu_glue_network.c (array)",
+  "game/frontend/screens.c (array)",
+  "game/frontend/track_page_glue.c (array)",
+  "game/frontend/track_page_row.c (array)"
+ ],
+ "formats/mod_ini.h": [
+  "game/frontend/added_card.c (array)",
+  "game/frontend/central_glue_results.c (array)"
+ ],
+ "formats/path_case.h": [
+  "game/frontend/track_page_glue.c (array)"
+ ],
+ "formats/pbs.h": [
+  "game/frontend/added_gallery_glue.c (array)"
+ ],
+ "formats/png.h": [
+  "game/frontend/added_gallery_glue.c (array)",
+  "game/frontend/added_gallery_tints.c (array)",
+  "game/frontend/boot_relief_glue.c (array)",
+  "game/frontend/boot_screen_glue.c (array)",
+  "game/frontend/track_page_glue.c (array)"
+ ],
+ "formats/qfs.h": [
+  "game/frontend/added_gallery_setup.c (array)",
+  "game/frontend/gallery_layout.c (array)",
+  "game/frontend/track_page_row.c (array)"
+ ],
+ "formats/shape_bank.h": [
+  "game/frontend/pause_map.c (array)"
+ ],
+ "formats/showcase_tint.h": [
+  "game/frontend/added_gallery_glue.c (array)",
+  "game/frontend/car_records_screen.c (array)"
+ ],
+ "formats/shpi_build.h": [
+  "game/frontend/added_best_art.c (array)",
+  "game/frontend/added_card.c (array)",
+  "game/frontend/lunar_art.c (array)",
+  "game/frontend/pause_map.c (array)"
+ ],
+ "formats/stock_content.h": [
+  "game/frontend/added_card_glue.c (array)",
+  "game/frontend/added_gallery_glue.c (array)",
+  "game/frontend/best_times.c (array)",
+  "game/frontend/car_records_view.c (array)",
+  "game/frontend/central_glue.c (array)",
+  "game/frontend/central_glue_cups.c (array)",
+  "game/frontend/central_glue_setup.c (array)",
+  "game/frontend/central_glue_tracks.c (array)",
+  "game/frontend/menu_glue_setup.c (array)",
+  "game/frontend/records_glue.c (array)",
+  "game/frontend/records_route.c (array)",
+  "game/frontend/results_screen.c (array)",
+  "game/frontend/tournament_pick.c (array)",
+  "game/frontend/track_list.c (array)",
+  "game/frontend/track_pick.c (array)",
+  "game/frontend/track_select.c (array)"
+ ],
+ "formats/track_piece.h": [
+  "game/frontend/track_page.c (array)",
+  "game/frontend/variant_rule.c (array)"
+ ],
+ "formats/tri.h": [
+  "game/frontend/pause_map.h (array)"
+ ],
+ "found the game lost": [
+  "game/frontend/link_central.c (array)"
+ ],
+ "fr1d": [
+  "game/frontend/showcase_pages.c (array)"
+ ],
+ "fr1l": [
+  "game/frontend/showcase_pages.c (array)"
+ ],
+ "fr2d": [
+  "game/frontend/showcase_pages.c (array)"
+ ],
+ "fr2l": [
+  "game/frontend/showcase_pages.c (array)"
+ ],
+ "frml": [
+  "game/frontend/showcase_figures.c (array)"
+ ],
+ "frontend/art/": [
+  "game/frontend/added_gallery_glue.c (array)",
+  "game/frontend/menu_glue_setup.c (array)"
+ ],
+ "frontend/gart/": [
+  "game/frontend/added_gallery_glue.c (array)",
+  "game/frontend/menu_glue_setup.c (array)"
+ ],
+ "frontend/gshow/": [
+  "game/frontend/added_gallery_glue.c (array)",
+  "game/frontend/added_gallery_glue.c (array)",
+  "game/frontend/menu_glue_screens.c (array)",
+  "game/frontend/menu_glue_setup.c (array)"
+ ],
+ "frontend/gspeech/": [
+  "game/frontend/menu_audio.c (array)"
+ ],
+ "frontend/show/": [
+  "game/frontend/added_gallery_glue.c (array)",
+  "game/frontend/added_gallery_glue.c (array)",
+  "game/frontend/menu_glue_screens.c (array)",
+  "game/frontend/menu_glue_setup.c (array)"
+ ],
+ "frontend/speech/": [
+  "game/frontend/menu_audio.c (array)"
+ ],
+ "gallery.png": [
+  "game/frontend/added_gallery_glue.c (array)"
+ ],
+ "game/audio/lunar_speech.h": [
+  "game/frontend/menu_audio.c (array)",
+  "game/frontend/track_select.c (array)"
+ ],
+ "game/frontend/added_best_art.h": [
+  "game/frontend/added_best_art.c (array)",
+  "game/frontend/added_best_art_bank.c (array)",
+  "game/frontend/central_glue.c (array)",
+  "game/frontend/central_glue_setup.c (array)",
+  "game/frontend/central_glue_tracks.c (array)"
+ ],
+ "game/frontend/added_card.h": [
+  "game/frontend/added_card_glue.c (array)",
+  "game/frontend/added_gallery_draw.c (array)",
+  "game/frontend/track_page_glue.c (array)",
+  "game/frontend/ui_kit.c (array)"
+ ],
+ "game/frontend/added_card_text.h": [
+  "game/frontend/added_card_glue.c (array)",
+  "game/frontend/track_page_glue.c (array)"
+ ],
+ "game/frontend/added_gallery.h": [
+  "game/frontend/added_gallery.c (array)",
+  "game/frontend/added_gallery_glue.c (array)",
+  "game/frontend/added_gallery_page.h (array)",
+  "game/frontend/car_records_screen.c (array)",
+  "game/frontend/gallery_layout.c (array)",
+  "game/frontend/menu_glue_setup.c (array)",
+  "game/frontend/warrior_page.h (array)"
+ ],
+ "game/frontend/added_gallery_page.h": [
+  "game/frontend/added_gallery_glue.c (array)",
+  "game/frontend/added_gallery_tints.c (array)"
+ ],
+ "game/frontend/added_gallery_run.h": [
+  "game/frontend/added_gallery_glue.c (array)"
+ ],
+ "game/frontend/added_gallery_setup.h": [
+  "game/frontend/added_gallery_page.h (array)",
+  "game/frontend/menu_glue_setup.c (array)"
+ ],
+ "game/frontend/addr_box.h": [
+  "game/frontend/content_dialog_glue.c (array)"
+ ],
+ "game/frontend/addr_entry.h": [
+  "game/frontend/addr_box.c (array)"
+ ],
+ "game/frontend/after_race.h": [
+  "game/frontend/after_race.c (array)",
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)"
+ ],
+ "game/frontend/audio_menu.h": [
+  "game/frontend/audio_menu.c (array)",
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)"
+ ],
+ "game/frontend/audio_slider.h": [
+  "game/frontend/audio_menu.c (array)"
+ ],
+ "game/frontend/best_times.h": [
+  "game/frontend/best_times_pages.h (array)",
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/records_glue.h (array)"
+ ],
+ "game/frontend/best_times_pages.h": [
+  "game/frontend/best_times.c (array)",
+  "game/frontend/records_glue.c (array)"
+ ],
+ "game/frontend/best_totals_screen.h": [
+  "game/frontend/best_totals_screen.c (array)",
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)"
+ ],
+ "game/frontend/boot_quant.h": [
+  "game/frontend/added_gallery_glue.c (array)",
+  "game/frontend/boot_screen_glue.c (array)",
+  "game/frontend/gallery_layout.c (array)",
+  "game/frontend/track_page_glue.c (array)"
+ ],
+ "game/frontend/boot_relief.h": [
+  "game/frontend/boot_screen_glue.c (array)"
+ ],
+ "game/frontend/boot_screen.h": [
+  "game/frontend/added_gallery_glue.c (array)",
+  "game/frontend/added_gallery_page.h (array)",
+  "game/frontend/boot_screen.c (array)",
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/intro_glue.c (array)",
+  "game/frontend/track_page_glue.c (array)"
+ ],
+ "game/frontend/car_figures.h": [
+  "game/frontend/added_gallery_glue.c (array)"
+ ],
+ "game/frontend/car_list.h": [
+  "game/frontend/added_gallery_glue.c (array)",
+  "game/frontend/central_select.c (array)"
+ ],
+ "game/frontend/car_pick.h": [
+  "game/frontend/central_glue.c (array)",
+  "game/frontend/central_glue_setup.c (array)",
+  "game/frontend/central_glue_tracks.c (array)"
+ ],
+ "game/frontend/car_records.h": [
+  "game/frontend/car_records_view.h (array)"
+ ],
+ "game/frontend/car_records_screen.h": [
+  "game/frontend/added_gallery_glue.c (array)",
+  "game/frontend/menu_glue_setup.c (array)"
+ ],
+ "game/frontend/car_records_view.h": [
+  "game/frontend/car_records_screen.c (array)"
+ ],
+ "game/frontend/card_marks.h": [
+  "game/frontend/car_card_marks.c (array)",
+  "game/frontend/central_draw.c (array)",
+  "game/frontend/central_glue.c (array)",
+  "game/frontend/central_glue_setup.c (array)",
+  "game/frontend/central_glue_tracks.c (array)"
+ ],
+ "game/frontend/card_overlay.h": [
+  "game/frontend/card_overlay_glue.c (array)",
+  "game/frontend/central_draw.c (array)"
+ ],
+ "game/frontend/central.h": [
+  "game/frontend/card_overlay_glue.c (array)",
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/control_central_art.c (array)",
+  "game/frontend/race_settings.c (array)"
+ ],
+ "game/frontend/central_banner.h": [
+  "game/frontend/central.c (array)",
+  "game/frontend/central_draw.c (array)"
+ ],
+ "game/frontend/central_glue_ops.h": [
+  "game/frontend/central_glue_private.h (array)"
+ ],
+ "game/frontend/central_glue_private.h": [
+  "game/frontend/added_card_glue.c (array)",
+  "game/frontend/added_gallery_glue.c (array)",
+  "game/frontend/car_card_marks.c (array)",
+  "game/frontend/car_records_screen.c (array)",
+  "game/frontend/card_overlay_glue.c (array)",
+  "game/frontend/central_glue.c (array)",
+  "game/frontend/central_glue_choice.c (array)",
+  "game/frontend/central_glue_cups.c (array)",
+  "game/frontend/central_glue_games.c (array)",
+  "game/frontend/central_glue_options.c (array)",
+  "game/frontend/central_glue_plus.c (array)",
+  "game/frontend/central_glue_race.c (array)",
+  "game/frontend/central_glue_results.c (array)",
+  "game/frontend/central_glue_setup.c (array)",
+  "game/frontend/central_glue_tracks.c (array)",
+  "game/frontend/track_page_glue.c (array)"
+ ],
+ "game/frontend/central_invite.h": [
+  "game/frontend/central_draw.c (array)",
+  "game/frontend/central_follow.c (array)",
+  "game/frontend/central_invite.c (array)",
+  "game/frontend/central_keys.c (array)",
+  "game/frontend/central_select.c (array)"
+ ],
+ "game/frontend/central_run.h": [
+  "game/frontend/central.c (array)",
+  "game/frontend/central_draw.c (array)",
+  "game/frontend/central_follow.c (array)",
+  "game/frontend/central_keys.c (array)",
+  "game/frontend/central_select.c (array)"
+ ],
+ "game/frontend/central_split.h": [
+  "game/frontend/car_records_screen.c (array)",
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_options_text.c (array)",
+  "game/frontend/menu_glue_extras.c (array)"
+ ],
+ "game/frontend/cg_setup.h": [
+  "game/frontend/menu_glue_setup.c (array)"
+ ],
+ "game/frontend/chat.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/chat.c (array)"
+ ],
+ "game/frontend/cheat_code.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)"
+ ],
+ "game/frontend/check_options.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)"
+ ],
+ "game/frontend/circuit_results.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/circuit_results.c (array)"
+ ],
+ "game/frontend/config.h": [
+  "game/frontend/car_records_screen.c (array)",
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/frontend.c (array)",
+  "game/frontend/intro_glue.c (array)",
+  "game/frontend/link_rules.c (array)",
+  "game/frontend/menu_audio.c (array)",
+  "game/frontend/menu_glue_private.h (array)"
+ ],
+ "game/frontend/config_bgnd.h": [
+  "game/frontend/added_gallery_glue.c (array)",
+  "game/frontend/car_records_screen.c (array)",
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/central_options_text.c (array)",
+  "game/frontend/credits_pages_glue.c (array)",
+  "game/frontend/item_art.h (array)",
+  "game/frontend/menu_glue_network.c (array)",
+  "game/frontend/menu_glue_private.h (array)",
+  "game/frontend/menu_glue_private.h (array)",
+  "game/frontend/track_page_glue.c (array)"
+ ],
+ "game/frontend/config_dat.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/intro_glue.c (array)",
+  "game/frontend/records_import.c (array)",
+  "game/frontend/tournament.h (array)",
+  "game/frontend/unlock_level.h (array)"
+ ],
+ "game/frontend/config_records.h": [
+  "game/frontend/config_dat.c (array)"
+ ],
+ "game/frontend/content_dialog_glue.h": [
+  "game/frontend/host_glue.c (array)",
+  "game/frontend/join_glue.c (array)",
+  "game/frontend/menu_glue_network.c (array)"
+ ],
+ "game/frontend/control_central_art.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/control_central_art.c (array)"
+ ],
+ "game/frontend/controls_menu.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/controls_menu.c (array)"
+ ],
+ "game/frontend/controls_plus.h": [
+  "game/frontend/controls_menu.c (array)",
+  "game/frontend/controls_plus_private.h (array)"
+ ],
+ "game/frontend/cop_stop.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/win_movie.h (array)"
+ ],
+ "game/frontend/credits.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/credits_pages.h (array)"
+ ],
+ "game/frontend/credits_pages.h": [
+  "game/frontend/central_glue_race.c (array)",
+  "game/frontend/credits_pages.c (array)",
+  "game/frontend/credits_pages_glue.c (array)"
+ ],
+ "game/frontend/credits_pages_draw.h": [
+  "game/frontend/credits_pages_glue.c (array)"
+ ],
+ "game/frontend/credits_relief.h": [
+  "game/frontend/credits_pages_glue.c (array)"
+ ],
+ "game/frontend/ea_lib.h": [
+  "game/frontend/added_best_art_bank.c (array)",
+  "game/frontend/added_card_glue.c (array)",
+  "game/frontend/added_gallery_glue.c (array)",
+  "game/frontend/boot_screen_glue.c (array)",
+  "game/frontend/car_card_marks.c (array)",
+  "game/frontend/car_records_screen.c (array)",
+  "game/frontend/card_overlay_glue.c (array)",
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/central_options_text.c (array)",
+  "game/frontend/content_dialog_glue.c (array)",
+  "game/frontend/credits_pages_glue.c (array)",
+  "game/frontend/intro_glue.c (array)",
+  "game/frontend/lunar_art_bank.c (array)",
+  "game/frontend/menu_glue_private.h (array)",
+  "game/frontend/track_page_glue.c (array)"
+ ],
+ "game/frontend/edition_rules.h": [
+  "game/frontend/central.c (array)",
+  "game/frontend/central_glue.c (array)",
+  "game/frontend/central_glue_race.c (array)",
+  "game/frontend/central_glue_setup.c (array)",
+  "game/frontend/central_glue_tracks.c (array)",
+  "game/frontend/extras_menu.c (array)",
+  "game/frontend/menu_glue.c (array)",
+  "game/frontend/tournament_pick.c (array)",
+  "game/frontend/unlock_level.c (array)"
+ ],
+ "game/frontend/extras_apply.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/edition_rules.h (array)"
+ ],
+ "game/frontend/extras_menu.h": [
+  "game/frontend/extras_menu.c (array)",
+  "game/frontend/menu_glue_private.h (array)"
+ ],
+ "game/frontend/file_list.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/game_list.c (array)"
+ ],
+ "game/frontend/frontend.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/config.c (array)",
+  "game/frontend/frontend.c (array)",
+  "game/frontend/intro_glue.c (array)",
+  "game/frontend/link_central.c (array)",
+  "game/frontend/link_game.c (array)",
+  "game/frontend/link_session.c (array)",
+  "game/frontend/menu_glue_private.h (array)"
+ ],
+ "game/frontend/frontend_loop.h": [
+  "game/frontend/frontend.c (array)"
+ ],
+ "game/frontend/gallery_label.h": [
+  "game/frontend/added_gallery_draw.c (array)",
+  "game/frontend/menu_glue_setup.c (array)"
+ ],
+ "game/frontend/gallery_layout.h": [
+  "game/frontend/added_gallery.c (array)",
+  "game/frontend/added_gallery_glue.c (array)",
+  "game/frontend/added_gallery_page.h (array)",
+  "game/frontend/added_gallery_run.c (array)",
+  "game/frontend/added_gallery_setup.h (array)",
+  "game/frontend/car_card_marks.c (array)",
+  "game/frontend/car_records_screen.c (array)",
+  "game/frontend/menu_glue_setup.c (array)",
+  "game/frontend/track_page_glue.c (array)",
+  "game/frontend/track_page_row.c (array)"
+ ],
+ "game/frontend/gallery_photo.h": [
+  "game/frontend/added_gallery_glue.c (array)"
+ ],
+ "game/frontend/game_file.h": [
+  "game/frontend/config.c (array)"
+ ],
+ "game/frontend/game_list.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)"
+ ],
+ "game/frontend/game_mode.h": [
+  "game/frontend/menu_glue_private.h (array)"
+ ],
+ "game/frontend/graphics_menu.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/graphics_menu.c (array)"
+ ],
+ "game/frontend/graphics_own.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/graphics_own.c (array)"
+ ],
+ "game/frontend/graphics_plus.h": [
+  "game/frontend/graphics_menu.c (array)"
+ ],
+ "game/frontend/host_glue.h": [
+  "game/frontend/menu_glue_network.c (array)"
+ ],
+ "game/frontend/host_port.h": [
+  "game/frontend/host_glue.c (array)"
+ ],
+ "game/frontend/host_screen.h": [
+  "game/frontend/host_glue.c (array)"
+ ],
+ "game/frontend/intro.h": [
+  "game/frontend/intro_glue.c (array)"
+ ],
+ "game/frontend/intro_glue.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/frontend.c (array)",
+  "game/frontend/menu_glue_private.h (array)"
+ ],
+ "game/frontend/item_art.h": [
+  "game/frontend/menu_glue_private.h (array)"
+ ],
+ "game/frontend/join_connect.h": [
+  "game/frontend/join_glue.c (array)"
+ ],
+ "game/frontend/join_form.h": [
+  "game/frontend/join_glue.c (array)"
+ ],
+ "game/frontend/join_glue.h": [
+  "game/frontend/frontend.c (array)",
+  "game/frontend/host_glue.c (array)",
+  "game/frontend/menu_glue_network.c (array)"
+ ],
+ "game/frontend/join_screen.h": [
+  "game/frontend/join_glue.c (array)"
+ ],
+ "game/frontend/key_capture.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)"
+ ],
+ "game/frontend/key_name.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)"
+ ],
+ "game/frontend/lap_times.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/lap_times.c (array)"
+ ],
+ "game/frontend/link_central.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/link_banner.c (array)",
+  "game/frontend/link_central.c (array)",
+  "game/frontend/link_messages.c (array)",
+  "game/frontend/link_race.c (array)",
+  "game/frontend/link_session.c (array)",
+  "game/frontend/menu_glue_dialogs.c (array)"
+ ],
+ "game/frontend/link_game.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/central_glue_race.c (array)",
+  "game/frontend/frontend.c (array)",
+  "game/frontend/join_glue.c (array)",
+  "game/frontend/link_game.c (array)",
+  "game/frontend/link_race.c (array)",
+  "game/frontend/menu_glue_dialogs.c (array)",
+  "game/frontend/menu_glue_network.c (array)",
+  "game/frontend/menu_glue_private.h (array)"
+ ],
+ "game/frontend/link_mode.h": [
+  "game/frontend/link_mode.c (array)",
+  "game/frontend/link_mode_glue.c (array)"
+ ],
+ "game/frontend/link_mode_glue.h": [
+  "game/frontend/central_glue.c (array)",
+  "game/frontend/central_glue_setup.c (array)",
+  "game/frontend/central_glue_tracks.c (array)",
+  "game/frontend/frontend.c (array)",
+  "game/frontend/link_central.c (array)",
+  "game/frontend/link_race.c (array)",
+  "game/frontend/link_session.c (array)",
+  "game/frontend/menu_glue_dialogs.c (array)"
+ ],
+ "game/frontend/link_node.h": [
+  "game/frontend/link_banner.c (array)",
+  "game/frontend/link_central.c (array)",
+  "game/frontend/link_game.c (array)",
+  "game/frontend/link_messages.c (array)",
+  "game/frontend/link_mode.c (array)",
+  "game/frontend/link_race.c (array)",
+  "game/frontend/link_session.c (array)",
+  "game/frontend/net_others.c (array)",
+  "game/frontend/net_return.c (array)"
+ ],
+ "game/frontend/link_race.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/link_race.c (array)"
+ ],
+ "game/frontend/link_rules.h": [
+  "game/frontend/link_central.c (array)",
+  "game/frontend/link_race.c (array)"
+ ],
+ "game/frontend/link_sync.h": [
+  "game/frontend/join_glue.c (array)",
+  "game/frontend/link_central.c (array)",
+  "game/frontend/link_game.c (array)",
+  "game/frontend/link_messages.c (array)",
+  "game/frontend/link_mode_glue.c (array)",
+  "game/frontend/link_race.c (array)",
+  "game/frontend/link_session.c (array)"
+ ],
+ "game/frontend/load_save.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)"
+ ],
+ "game/frontend/load_save2.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)"
+ ],
+ "game/frontend/lunar_art.h": [
+  "game/frontend/central_glue.c (array)",
+  "game/frontend/central_glue_setup.c (array)",
+  "game/frontend/central_glue_tracks.c (array)",
+  "game/frontend/lunar_art.c (array)",
+  "game/frontend/lunar_art_bank.c (array)",
+  "game/frontend/lunar_art_glue.c (array)",
+  "game/frontend/lunar_art_title.c (array)"
+ ],
+ "game/frontend/lunar_art_private.h": [
+  "game/frontend/lunar_art.c (array)",
+  "game/frontend/lunar_art_title.c (array)"
+ ],
+ "game/frontend/lunar_card.h": [
+  "game/frontend/central_draw.c (array)"
+ ],
+ "game/frontend/mech_figures.h": [
+  "game/frontend/added_gallery_page.h (array)"
+ ],
+ "game/frontend/menu_audio.h": [
+  "game/frontend/added_gallery_glue.c (array)",
+  "game/frontend/car_records_screen.c (array)",
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/content_dialog_glue.c (array)",
+  "game/frontend/frontend.c (array)",
+  "game/frontend/intro_glue.c (array)",
+  "game/frontend/menu_audio.c (array)",
+  "game/frontend/menu_glue_private.h (array)",
+  "game/frontend/tgv_player.c (array)",
+  "game/frontend/track_page_glue.c (array)"
+ ],
+ "game/frontend/menu_glue.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/central_pages.c (array)",
+  "game/frontend/content_dialog_glue.c (array)",
+  "game/frontend/frontend.c (array)",
+  "game/frontend/intro_glue.c (array)",
+  "game/frontend/link_central.c (array)",
+  "game/frontend/link_game.c (array)",
+  "game/frontend/link_messages.c (array)",
+  "game/frontend/link_mode_glue.c (array)",
+  "game/frontend/link_race.c (array)",
+  "game/frontend/link_session.c (array)",
+  "game/frontend/menu_glue_private.h (array)"
+ ],
+ "game/frontend/menu_glue_private.h": [
+  "game/frontend/fullscreen_toggle.c (array)",
+  "game/frontend/link_mode_glue.c (array)",
+  "game/frontend/menu_glue.c (array)",
+  "game/frontend/menu_glue_dialogs.c (array)",
+  "game/frontend/menu_glue_extras.c (array)",
+  "game/frontend/menu_glue_network.c (array)",
+  "game/frontend/pad_keyboard_glue.c (array)"
+ ],
+ "game/frontend/menu_race.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)"
+ ],
+ "game/frontend/menu_sound.h": [
+  "game/frontend/menu_audio.c (array)"
+ ],
+ "game/frontend/message_banner.h": [
+  "game/frontend/menu_glue_private.h (array)",
+  "game/frontend/replay_box.h (array)"
+ ],
+ "game/frontend/mode_choices.h": [
+  "game/frontend/menu_glue.c (array)",
+  "game/frontend/mode_choices.c (array)",
+  "game/frontend/ui_kit.c (array)"
+ ],
+ "game/frontend/name_box.h": [
+  "game/frontend/menu_glue_private.h (array)",
+  "game/frontend/name_box.c (array)"
+ ],
+ "game/frontend/net_address_saved.h": [
+  "game/frontend/join_form.c (array)"
+ ],
+ "game/frontend/net_host.h": [
+  "game/frontend/link_central.c (array)",
+  "game/frontend/menu_glue_private.h (array)"
+ ],
+ "game/frontend/net_journey.h": [
+  "game/frontend/join_connect.h (array)",
+  "game/frontend/link_game.c (array)",
+  "game/frontend/menu_glue_network.c (array)",
+  "game/frontend/net_host.h (array)"
+ ],
+ "game/frontend/net_others.h": [
+  "game/frontend/link_messages.c (array)",
+  "game/frontend/link_session.c (array)",
+  "game/frontend/net_others.c (array)"
+ ],
+ "game/frontend/net_return.h": [
+  "game/frontend/central_glue.c (array)",
+  "game/frontend/central_glue_setup.c (array)",
+  "game/frontend/central_glue_tracks.c (array)",
+  "game/frontend/frontend.c (array)",
+  "game/frontend/link_game.c (array)",
+  "game/frontend/link_messages.c (array)",
+  "game/frontend/link_session.c (array)",
+  "game/frontend/menu_glue_network.c (array)",
+  "game/frontend/net_return.c (array)"
+ ],
+ "game/frontend/net_setup.h": [
+  "game/frontend/central_glue_net_setup.c (array)",
+  "game/frontend/menu_glue_setup.c (array)"
+ ],
+ "game/frontend/net_texts.h": [
+  "game/frontend/central_invite.c (array)",
+  "game/frontend/content_dialog_glue.c (array)",
+  "game/frontend/game_mode.c (array)",
+  "game/frontend/host_glue.c (array)",
+  "game/frontend/join_glue.c (array)",
+  "game/frontend/link_central.c (array)",
+  "game/frontend/link_game.c (array)",
+  "game/frontend/menu_glue_network.c (array)",
+  "game/frontend/net_others.c (array)"
+ ],
+ "game/frontend/net_tile_art.h": [
+  "game/frontend/menu_glue_network.c (array)"
+ ],
+ "game/frontend/net_tiles.h": [
+  "game/frontend/menu_glue_network.c (array)",
+  "game/frontend/net_host.c (array)",
+  "game/frontend/net_tile_art.h (array)"
+ ],
+ "game/frontend/next_segment.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)"
+ ],
+ "game/frontend/options_menu.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/menu_glue_private.h (array)",
+  "game/frontend/options_menu.c (array)"
+ ],
+ "game/frontend/own_row_text.h": [
+  "game/frontend/central_glue_plus.c (array)"
+ ],
+ "game/frontend/pad_keyboard.h": [
+  "game/frontend/addr_box.h (array)",
+  "game/frontend/pad_keyboard_input.h (array)"
+ ],
+ "game/frontend/pad_keyboard_draw.h": [
+  "game/frontend/addr_box.c (array)",
+  "game/frontend/pad_keyboard_glue.c (array)"
+ ],
+ "game/frontend/pad_keyboard_glue.h": [
+  "game/frontend/central_glue_games.c (array)",
+  "game/frontend/content_dialog_glue.c (array)"
+ ],
+ "game/frontend/pad_keyboard_input.h": [
+  "game/frontend/addr_box.c (array)",
+  "game/frontend/chat.c (array)",
+  "game/frontend/content_dialog_glue.c (array)",
+  "game/frontend/pad_keyboard_glue.c (array)",
+  "game/frontend/text_entry.c (array)"
+ ],
+ "game/frontend/page_arrows.h": [
+  "game/frontend/car_records_screen.c (array)",
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/controls_menu.h (array)",
+  "game/frontend/extras_menu.h (array)",
+  "game/frontend/graphics_menu.h (array)",
+  "game/frontend/page_arrows.c (array)",
+  "game/frontend/ui_kit.h (array)"
+ ],
+ "game/frontend/palette_put.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/menu_glue_private.h (array)",
+  "game/frontend/menu_race.c (array)",
+  "game/frontend/results_screen.h (array)",
+  "game/frontend/screen_show.h (array)",
+  "game/frontend/showcase.c (array)",
+  "game/frontend/standings.h (array)",
+  "game/frontend/track_select.h (array)"
+ ],
+ "game/frontend/picture_palette.h": [
+  "game/frontend/added_card.c (array)"
+ ],
+ "game/frontend/race_settings.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/edition_rules.h (array)",
+  "game/frontend/link_rules.c (array)",
+  "game/frontend/race_settings.c (array)",
+  "game/frontend/tournament.h (array)",
+  "game/frontend/track_pick.h (array)",
+  "game/frontend/usage_race.c (array)"
+ ],
+ "game/frontend/random_pick.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/intro_glue.c (array)"
+ ],
+ "game/frontend/record_check.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/record_check.c (array)",
+  "game/frontend/records_route.h (array)"
+ ],
+ "game/frontend/record_conditions.h": [
+  "game/frontend/best_times_pages.c (array)",
+  "game/frontend/results_screen.c (array)"
+ ],
+ "game/frontend/records_block.h": [
+  "game/frontend/best_totals_screen.c (array)",
+  "game/frontend/circuit_results.c (array)",
+  "game/frontend/lap_times.c (array)",
+  "game/frontend/menu_race.c (array)",
+  "game/frontend/record_check.c (array)",
+  "game/frontend/records_route.c (array)",
+  "game/frontend/results_screen.c (array)",
+  "game/frontend/track_results.c (array)"
+ ],
+ "game/frontend/records_glue.h": [
+  "game/frontend/car_records_screen.c (array)",
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)"
+ ],
+ "game/frontend/records_import.h": [
+  "game/frontend/records_glue.c (array)"
+ ],
+ "game/frontend/records_route.h": [
+  "game/frontend/best_times_pages.c (array)",
+  "game/frontend/best_totals_screen.c (array)",
+  "game/frontend/central_banner.c (array)",
+  "game/frontend/circuit_results.c (array)",
+  "game/frontend/records_glue.h (array)",
+  "game/frontend/records_import.c (array)",
+  "game/frontend/results_screen.c (array)",
+  "game/frontend/track_results.c (array)"
+ ],
+ "game/frontend/replay_box.h": [
+  "game/frontend/menu_glue_private.h (array)"
+ ],
+ "game/frontend/replay_label.h": [
+  "game/frontend/central_glue_games.c (array)",
+  "game/frontend/game_list.c (array)",
+  "game/frontend/replay_label.c (array)"
+ ],
+ "game/frontend/results_screen.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/records_glue.h (array)",
+  "game/frontend/results_screen.c (array)",
+  "game/frontend/standings.c (array)"
+ ],
+ "game/frontend/save_box.h": [
+  "game/frontend/menu_glue_private.h (array)",
+  "game/frontend/replay_box.h (array)"
+ ],
+ "game/frontend/save_files.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/intro_glue.c (array)",
+  "game/frontend/menu_glue_private.h (array)"
+ ],
+ "game/frontend/screen_hold.h": [
+  "game/frontend/credits_pages.h (array)"
+ ],
+ "game/frontend/showcase.h": [
+  "game/frontend/added_gallery_glue.c (array)",
+  "game/frontend/central_select.c (array)",
+  "game/frontend/gallery_layout.c (array)",
+  "game/frontend/menu_glue_private.h (array)"
+ ],
+ "game/frontend/showcase_figures.h": [
+  "game/frontend/menu_glue_private.h (array)"
+ ],
+ "game/frontend/showcase_pages.h": [
+  "game/frontend/menu_glue_private.h (array)"
+ ],
+ "game/frontend/showcase_variants.h": [
+  "game/frontend/car_card_marks.c (array)",
+  "game/frontend/menu_glue_private.h (array)"
+ ],
+ "game/frontend/standings.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/standings.c (array)"
+ ],
+ "game/frontend/stat_text.h": [
+  "game/frontend/car_records_view.c (array)",
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/lap_times.c (array)"
+ ],
+ "game/frontend/text_box.h": [
+  "game/frontend/menu_glue_private.h (array)"
+ ],
+ "game/frontend/text_entry.h": [
+  "game/frontend/menu_glue_private.h (array)",
+  "game/frontend/text_entry.c (array)"
+ ],
+ "game/frontend/text_fit.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/menu_glue_private.h (array)",
+  "game/frontend/net_host.c (array)"
+ ],
+ "game/frontend/text_wrap.h": [
+  "game/frontend/added_card.c (array)",
+  "game/frontend/added_gallery_page.h (array)",
+  "game/frontend/car_records_view.c (array)",
+  "game/frontend/track_page_glue.c (array)"
+ ],
+ "game/frontend/tgv.h": [
+  "game/frontend/tgv_frame.c (array)"
+ ],
+ "game/frontend/tgv_frame.h": [
+  "game/frontend/tgv_player.c (array)"
+ ],
+ "game/frontend/tgv_player.h": [
+  "game/frontend/intro_glue.c (array)"
+ ],
+ "game/frontend/tgv_wide.h": [
+  "game/frontend/tgv_player.c (array)"
+ ],
+ "game/frontend/title.h": [
+  "game/frontend/menu_glue_private.h (array)"
+ ],
+ "game/frontend/title_art.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/item_art.h (array)",
+  "game/frontend/ui_kit.c (array)"
+ ],
+ "game/frontend/tournament.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/link_race.c (array)",
+  "game/frontend/tournament_cup.h (array)",
+  "game/frontend/win_movie.h (array)"
+ ],
+ "game/frontend/tournament_car.h": [
+  "game/frontend/central_follow.c (array)",
+  "game/frontend/central_keys.c (array)",
+  "game/frontend/options_menu.c (array)",
+  "game/frontend/race_settings.c (array)",
+  "game/frontend/track_select.c (array)"
+ ],
+ "game/frontend/tournament_cup.h": [
+  "game/frontend/central_glue_cups.c (array)"
+ ],
+ "game/frontend/tournament_pick.h": [
+  "game/frontend/central.h (array)",
+  "game/frontend/central_glue.c (array)",
+  "game/frontend/central_glue_games.c (array)"
+ ],
+ "game/frontend/tournament_variants.h": [
+  "game/frontend/central_glue.c (array)",
+  "game/frontend/central_glue_games.c (array)",
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_results.c (array)",
+  "game/frontend/central_glue_setup.c (array)",
+  "game/frontend/central_glue_tracks.c (array)",
+  "game/frontend/menu_glue_dialogs.c (array)"
+ ],
+ "game/frontend/track_list.h": [
+  "game/frontend/best_times.h (array)",
+  "game/frontend/car_records_view.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/central_select.c (array)",
+  "game/frontend/track_list.c (array)",
+  "game/frontend/track_pick.h (array)",
+  "game/frontend/track_select.h (array)"
+ ],
+ "game/frontend/track_page.h": [
+  "game/frontend/track_page_glue.c (array)",
+  "game/frontend/track_page_row.c (array)"
+ ],
+ "game/frontend/track_page_layout.h": [
+  "game/frontend/track_page_glue.c (array)"
+ ],
+ "game/frontend/track_page_row.h": [
+  "game/frontend/track_page_glue.c (array)"
+ ],
+ "game/frontend/track_pick.h": [
+  "game/frontend/central_draw.c (array)",
+  "game/frontend/central_glue.c (array)",
+  "game/frontend/central_glue_choice.c (array)",
+  "game/frontend/central_glue_race.c (array)",
+  "game/frontend/central_glue_results.c (array)",
+  "game/frontend/central_glue_setup.c (array)",
+  "game/frontend/central_glue_tracks.c (array)",
+  "game/frontend/link_rules.c (array)",
+  "game/frontend/track_pick.c (array)"
+ ],
+ "game/frontend/track_results.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/track_results.c (array)"
+ ],
+ "game/frontend/track_select.h": [
+  "game/frontend/best_times.h (array)",
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/track_page.c (array)",
+  "game/frontend/track_select.c (array)"
+ ],
+ "game/frontend/ui_kit.h": [
+  "game/frontend/added_gallery_setup.h (array)",
+  "game/frontend/car_records_view.c (array)",
+  "game/frontend/central_glue_plus.c (array)",
+  "game/frontend/central_glue_results.c (array)",
+  "game/frontend/central_pages.c (array)",
+  "game/frontend/controls_plus_private.h (array)",
+  "game/frontend/credits_pages_draw.c (array)",
+  "game/frontend/extras_menu.c (array)",
+  "game/frontend/gallery_label.c (array)",
+  "game/frontend/game_mode.c (array)",
+  "game/frontend/graphics_own.c (array)",
+  "game/frontend/menu_glue_network.c (array)",
+  "game/frontend/net_tile_art.c (array)",
+  "game/frontend/options_menu.c (array)",
+  "game/frontend/page_arrows.c (array)",
+  "game/frontend/track_page_glue.c (array)",
+  "game/frontend/track_select.c (array)",
+  "game/frontend/ui_kit.c (array)"
+ ],
+ "game/frontend/ui_kit_metrics.h": [
+  "game/frontend/car_records_view.h (array)",
+  "game/frontend/central_glue_plus.c (array)",
+  "game/frontend/controls_plus_private.h (array)",
+  "game/frontend/game_mode.c (array)",
+  "game/frontend/join_glue.c (array)",
+  "game/frontend/menu_glue_network.c (array)",
+  "game/frontend/net_tile_art.h (array)",
+  "game/frontend/ui_kit.h (array)"
+ ],
+ "game/frontend/unlock_level.h": [
+  "game/frontend/central_draw.c (array)",
+  "game/frontend/central_glue.c (array)",
+  "game/frontend/central_glue_games.c (array)",
+  "game/frontend/central_glue_race.c (array)",
+  "game/frontend/central_glue_setup.c (array)",
+  "game/frontend/central_glue_tracks.c (array)",
+  "game/frontend/extras_menu.c (array)",
+  "game/frontend/link_rules.c (array)",
+  "game/frontend/menu_glue_extras.c (array)"
+ ],
+ "game/frontend/usage_race.h": [
+  "game/frontend/central_glue_results.c (array)",
+  "game/frontend/menu_glue_network.c (array)"
+ ],
+ "game/frontend/variant_rule.h": [
+  "game/frontend/central_draw.c (array)",
+  "game/frontend/central_glue.c (array)",
+  "game/frontend/central_glue_choice.c (array)",
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/central_glue_results.c (array)",
+  "game/frontend/central_glue_setup.c (array)",
+  "game/frontend/central_glue_tracks.c (array)",
+  "game/frontend/menu_glue_dialogs.c (array)"
+ ],
+ "game/frontend/version_footer.h": [
+  "game/frontend/menu_glue_private.h (array)"
+ ],
+ "game/frontend/warrior_page.h": [
+  "game/frontend/added_gallery_glue.c (array)",
+  "game/frontend/warrior_page.c (array)"
+ ],
+ "game/frontend/win_movie.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)"
+ ],
+ "game/frontend/yes_no_box.h": [
+  "game/frontend/menu_glue_private.h (array)",
+  "game/frontend/results_screen.h (array)",
+  "game/frontend/screen_show.h (array)",
+  "game/frontend/standings.h (array)",
+  "game/frontend/track_select.h (array)",
+  "game/frontend/yes_no_box.c (array)"
+ ],
+ "game/gfx/flat.h": [
+  "game/frontend/ea_lib.c (array)"
+ ],
+ "game/net/net_address.h": [
+  "game/frontend/addr_box.h (array)",
+  "game/frontend/join_glue.c (array)"
+ ],
+ "game/net/net_host_list.h": [
+  "game/frontend/link_game.c (array)"
+ ],
+ "game/net/net_invite.h": [
+  "game/frontend/join_form.c (array)",
+  "game/frontend/join_glue.c (array)",
+  "game/frontend/link_game.c (array)",
+  "game/frontend/menu_glue_network.c (array)"
+ ],
+ "game/net/net_protocol.h": [
+  "game/frontend/link_game.c (array)",
+  "game/frontend/link_messages.c (array)",
+  "game/frontend/link_session.c (array)",
+  "game/frontend/net_host.c (array)"
+ ],
+ "game/net/net_random.h": [
+  "game/frontend/menu_glue_network.c (array)"
+ ],
+ "game/net/net_room_wait.h": [
+  "game/frontend/link_game.c (array)"
+ ],
+ "game/net/net_runtime.h": [
+  "game/frontend/link_game.h (array)"
+ ],
+ "game/net/net_server.h": [
+  "game/frontend/link_messages.c (array)"
+ ],
+ "game/net/net_sock.h": [
+  "game/frontend/link_game.c (array)"
+ ],
+ "game/net/net_udp.h": [
+  "game/frontend/host_glue.c (array)",
+  "game/frontend/menu_glue.c (array)",
+  "game/frontend/menu_glue_network.c (array)"
+ ],
+ "game/net/net_udp_service.h": [
+  "game/frontend/link_game.c (array)"
+ ],
+ "game/platform/platform.h": [
+  "game/frontend/added_card_glue.c (array)",
+  "game/frontend/added_gallery_glue.c (array)",
+  "game/frontend/added_gallery_tints.c (array)",
+  "game/frontend/addr_box.c (array)",
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/content_dialog_glue.c (array)",
+  "game/frontend/join_form.c (array)",
+  "game/frontend/link_game.c (array)",
+  "game/frontend/link_session.c (array)",
+  "game/frontend/menu_glue_network.c (array)",
+  "game/frontend/menu_glue_private.h (array)",
+  "game/frontend/menu_glue_private.h (array)",
+  "game/frontend/records_glue.c (array)",
+  "game/frontend/records_import.c (array)",
+  "game/frontend/save_files.c (array)",
+  "game/frontend/tournament_variants.c (array)",
+  "game/frontend/track_page_glue.c (array)"
+ ],
+ "game/platform/update.h": [
+  "game/frontend/menu_glue_private.h (array)"
+ ],
+ "game/race/car_load.h": [
+  "game/frontend/showcase_variants.c (array)"
+ ],
+ "game/race/car_paint.h": [
+  "game/frontend/added_gallery_draw.c (array)",
+  "game/frontend/car_card_marks.c (array)",
+  "game/frontend/menu_glue_setup.c (array)",
+  "game/frontend/showcase_variants.c (array)",
+  "game/frontend/warrior_page.c (array)"
+ ],
+ "game/race/car_registry.h": [
+  "game/frontend/added_card_glue.c (array)",
+  "game/frontend/added_gallery_glue.c (array)",
+  "game/frontend/car_list.h (array)",
+  "game/frontend/central_draw.c (array)",
+  "game/frontend/central_glue_race.c (array)",
+  "game/frontend/central_glue_results.c (array)",
+  "game/frontend/extras_menu.c (array)",
+  "game/frontend/race_settings.c (array)",
+  "game/frontend/records_glue.c (array)",
+  "game/frontend/records_route.c (array)",
+  "game/frontend/results_screen.h (array)"
+ ],
+ "game/race/car_variant.h": [
+  "game/frontend/menu_glue_setup.c (array)"
+ ],
+ "game/race/difficulty.h": [
+  "game/frontend/records_route.c (array)",
+  "game/frontend/usage_race.c (array)"
+ ],
+ "game/race/lobby_rules.h": [
+  "game/frontend/central_draw.c (array)",
+  "game/frontend/central_glue.c (array)",
+  "game/frontend/central_glue_net_setup.c (array)",
+  "game/frontend/central_glue_setup.c (array)",
+  "game/frontend/central_glue_tracks.c (array)",
+  "game/frontend/link_central.c (array)",
+  "game/frontend/link_messages.c (array)",
+  "game/frontend/link_mode_glue.c (array)",
+  "game/frontend/link_session.c (array)",
+  "game/frontend/menu_glue_extras.c (array)"
+ ],
+ "game/race/lunar_springs.h": [
+  "game/frontend/central_draw.c (array)"
+ ],
+ "game/race/police_look.h": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "game/race/psx_lgs.h": [
+  "game/frontend/track_select.c (array)"
+ ],
+ "game/race/race_menu.h": [
+  "game/frontend/pause_map.h (array)"
+ ],
+ "game/race/race_models.h": [
+  "game/frontend/car_card_marks.c (array)",
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/menu_glue_private.h (array)",
+  "game/frontend/showcase_variants.c (array)"
+ ],
+ "game/race/race_net.h": [
+  "game/frontend/link_game.h (array)",
+  "game/frontend/link_rules.c (array)"
+ ],
+ "game/race/race_net_games.h": [
+  "game/frontend/join_connect.h (array)",
+  "game/frontend/link_game.h (array)",
+  "game/frontend/net_host.h (array)"
+ ],
+ "game/race/race_net_players.h": [
+  "game/frontend/link_game.h (array)",
+  "game/frontend/net_host.h (array)"
+ ],
+ "game/race/race_net_services.h": [
+  "game/frontend/link_game.h (array)"
+ ],
+ "game/race/race_replay_image.h": [
+  "game/frontend/central_glue_games.c (array)"
+ ],
+ "game/race/race_sim.h": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "game/race/race_sound.h": [
+  "game/frontend/menu_audio.c (array)"
+ ],
+ "game/race/race_state.h": [
+  "game/frontend/link_game.h (array)",
+  "game/frontend/link_rules.c (array)"
+ ],
+ "game/race/session_rules.h": [
+  "game/frontend/extras_menu.h (array)",
+  "game/frontend/link_race.c (array)"
+ ],
+ "game/race/track_fam.h": [
+  "game/frontend/track_select.c (array)"
+ ],
+ "game/race/track_traits.h": [
+  "game/frontend/central_glue_results.c (array)",
+  "game/frontend/menu_race.c (array)"
+ ],
+ "game/race/weather.h": [
+  "game/frontend/best_times_pages.c (array)",
+  "game/frontend/card_marks.c (array)",
+  "game/frontend/central_glue.c (array)",
+  "game/frontend/central_glue_setup.c (array)",
+  "game/frontend/central_glue_tracks.c (array)",
+  "game/frontend/track_page_glue.c (array)",
+  "game/frontend/track_select.c (array)",
+  "game/frontend/usage_race.c (array)"
+ ],
+ "game/race/weather_snow.h": [
+  "game/frontend/records_route.c (array)"
+ ],
+ "game/sys/art_cache.h": [
+  "game/frontend/boot_relief_glue.c (array)",
+  "game/frontend/boot_screen_glue.c (array)",
+  "game/frontend/config_bgnd.c (array)",
+  "game/frontend/credits_pages_glue.c (array)",
+  "game/frontend/lunar_art_glue.c (array)"
+ ],
+ "game/sys/backdrop.h": [
+  "game/frontend/tgv_player.c (array)"
+ ],
+ "game/sys/car_looks.h": [
+  "game/frontend/added_gallery_glue.c (array)",
+  "game/frontend/central_glue.c (array)",
+  "game/frontend/central_glue_setup.c (array)",
+  "game/frontend/central_glue_tracks.c (array)"
+ ],
+ "game/sys/car_pieces.h": [
+  "game/frontend/added_gallery_tints.c (array)",
+  "game/frontend/central_glue.c (array)",
+  "game/frontend/central_glue_games.c (array)",
+  "game/frontend/central_glue_setup.c (array)",
+  "game/frontend/central_glue_tracks.c (array)",
+  "game/frontend/menu_glue_extras.c (array)"
+ ],
+ "game/sys/catalogue_used.h": [
+  "game/frontend/central_glue_race.c (array)"
+ ],
+ "game/sys/close_ask.h": [
+  "game/frontend/controls_menu.c (array)",
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "game/sys/control_map.h": [
+  "game/frontend/boot_screen_glue.c (array)",
+  "game/frontend/controls_menu.h (array)",
+  "game/frontend/pad_keyboard_input.h (array)"
+ ],
+ "game/sys/data_path.h": [
+  "game/frontend/added_card_glue.c (array)",
+  "game/frontend/boot_relief_glue.c (array)",
+  "game/frontend/boot_screen_glue.c (array)"
+ ],
+ "game/sys/edition.h": [
+  "game/frontend/mode_choices.c (array)"
+ ],
+ "game/sys/edition_file.h": [
+  "game/frontend/added_gallery_glue.c (array)",
+  "game/frontend/central_glue.c (array)",
+  "game/frontend/central_glue_games.c (array)",
+  "game/frontend/central_glue_race.c (array)",
+  "game/frontend/central_glue_setup.c (array)",
+  "game/frontend/central_glue_tracks.c (array)",
+  "game/frontend/menu_glue.c (array)",
+  "game/frontend/menu_glue_extras.c (array)",
+  "game/frontend/mode_choices.c (array)",
+  "game/frontend/track_page_glue.c (array)",
+  "game/frontend/unlock_level.c (array)"
+ ],
+ "game/sys/extras_marks.h": [
+  "game/frontend/link_rules.c (array)",
+  "game/frontend/records_glue.c (array)",
+  "game/frontend/records_route.c (array)"
+ ],
+ "game/sys/free_laps.h": [
+  "game/frontend/best_times.c (array)",
+  "game/frontend/best_times_pages.c (array)",
+  "game/frontend/circuit_results.c (array)",
+  "game/frontend/lap_times.c (array)",
+  "game/frontend/menu_race.c (array)",
+  "game/frontend/records_glue.c (array)",
+  "game/frontend/records_import.c (array)",
+  "game/frontend/records_route.c (array)",
+  "game/frontend/track_page_glue.c (array)"
+ ],
+ "game/sys/game_name.h": [
+  "game/frontend/boot_screen.c (array)",
+  "game/frontend/credits_pages.c (array)"
+ ],
+ "game/sys/input.h": [
+  "game/frontend/added_gallery_glue.c (array)",
+  "game/frontend/boot_screen_glue.c (array)",
+  "game/frontend/car_records_screen.c (array)",
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/content_dialog_glue.c (array)",
+  "game/frontend/credits_pages.c (array)",
+  "game/frontend/credits_pages_glue.c (array)",
+  "game/frontend/frontend.c (array)",
+  "game/frontend/intro_glue.c (array)",
+  "game/frontend/link_game.c (array)",
+  "game/frontend/menu_glue_private.h (array)",
+  "game/frontend/screens.c (array)",
+  "game/frontend/tgv_player.c (array)",
+  "game/frontend/track_page_glue.c (array)"
+ ],
+ "game/sys/key_codes.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/controls_menu.c (array)"
+ ],
+ "game/sys/mod_set.h": [
+  "game/frontend/central_glue_plus.c (array)",
+  "game/frontend/central_options_text.c (array)",
+  "game/frontend/credits_pages_glue.c (array)",
+  "game/frontend/menu_glue.c (array)",
+  "game/frontend/menu_glue_extras.c (array)",
+  "game/frontend/records_route.c (array)"
+ ],
+ "game/sys/palette.h": [
+  "game/frontend/added_gallery_draw.c (array)",
+  "game/frontend/added_gallery_glue.c (array)",
+  "game/frontend/added_gallery_setup.c (array)",
+  "game/frontend/car_card_marks.c (array)",
+  "game/frontend/car_records_screen.c (array)",
+  "game/frontend/card_overlay_glue.c (array)",
+  "game/frontend/ea_lib.c (array)",
+  "game/frontend/gallery_layout.c (array)",
+  "game/frontend/menu_glue_setup.c (array)",
+  "game/frontend/net_tile_art.c (array)",
+  "game/frontend/screens.c (array)",
+  "game/frontend/track_page_glue.c (array)"
+ ],
+ "game/sys/piece_print.h": [
+  "game/frontend/records_glue.c (array)"
+ ],
+ "game/sys/pointer.h": [
+  "game/frontend/added_gallery_glue.c (array)",
+  "game/frontend/added_gallery_run.c (array)",
+  "game/frontend/boot_screen_glue.c (array)",
+  "game/frontend/car_records_screen.c (array)",
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/content_dialog_glue.c (array)",
+  "game/frontend/credits_pages.c (array)",
+  "game/frontend/credits_pages_glue.c (array)",
+  "game/frontend/ea_lib.c (array)",
+  "game/frontend/link_game.c (array)",
+  "game/frontend/menu_audio.c (array)",
+  "game/frontend/menu_glue_private.h (array)",
+  "game/frontend/screens.c (array)",
+  "game/frontend/tgv_player.c (array)",
+  "game/frontend/track_page_glue.c (array)"
+ ],
+ "game/sys/port_controls.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)"
+ ],
+ "game/sys/port_extras.h": [
+  "game/frontend/added_gallery_glue.c (array)",
+  "game/frontend/central_banner.c (array)",
+  "game/frontend/central_draw.c (array)",
+  "game/frontend/central_glue_choice.c (array)",
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/edition_rules.h (array)",
+  "game/frontend/extras_menu.h (array)",
+  "game/frontend/frontend.c (array)",
+  "game/frontend/intro_glue.c (array)",
+  "game/frontend/link_rules.c (array)",
+  "game/frontend/menu_glue_extras.c (array)",
+  "game/frontend/menu_glue_private.h (array)",
+  "game/frontend/mode_choices.c (array)",
+  "game/frontend/pad_keyboard_glue.c (array)",
+  "game/frontend/records_glue.c (array)",
+  "game/frontend/showcase_variants.c (array)",
+  "game/frontend/tgv_player.c (array)",
+  "game/frontend/unlock_level.c (array)",
+  "game/frontend/unlock_level.h (array)",
+  "game/frontend/warrior_page.c (array)"
+ ],
+ "game/sys/port_log.h": [
+  "game/frontend/added_best_art_bank.c (array)",
+  "game/frontend/added_card_glue.c (array)",
+  "game/frontend/added_gallery_glue.c (array)",
+  "game/frontend/after_race.c (array)",
+  "game/frontend/best_totals_screen.c (array)",
+  "game/frontend/boot_relief_glue.c (array)",
+  "game/frontend/boot_screen_glue.c (array)",
+  "game/frontend/car_records_screen.c (array)",
+  "game/frontend/central.c (array)",
+  "game/frontend/central_draw.c (array)",
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/circuit_results.c (array)",
+  "game/frontend/config.c (array)",
+  "game/frontend/content_dialog_glue.c (array)",
+  "game/frontend/controls_menu.c (array)",
+  "game/frontend/credits_pages_glue.c (array)",
+  "game/frontend/ea_lib.c (array)",
+  "game/frontend/extras_menu.c (array)",
+  "game/frontend/frontend.c (array)",
+  "game/frontend/fullscreen_toggle.c (array)",
+  "game/frontend/game_list.c (array)",
+  "game/frontend/game_mode.c (array)",
+  "game/frontend/graphics_own.c (array)",
+  "game/frontend/lap_times.c (array)",
+  "game/frontend/link_central.c (array)",
+  "game/frontend/link_game.c (array)",
+  "game/frontend/link_messages.c (array)",
+  "game/frontend/link_mode_glue.c (array)",
+  "game/frontend/link_race.c (array)",
+  "game/frontend/link_session.c (array)",
+  "game/frontend/lunar_art_glue.c (array)",
+  "game/frontend/menu_audio.c (array)",
+  "game/frontend/menu_glue_private.h (array)",
+  "game/frontend/mode_choices.c (array)",
+  "game/frontend/name_box.c (array)",
+  "game/frontend/net_host.c (array)",
+  "game/frontend/options_menu.c (array)",
+  "game/frontend/records_glue.c (array)",
+  "game/frontend/records_import.c (array)",
+  "game/frontend/records_route.c (array)",
+  "game/frontend/results_screen.c (array)",
+  "game/frontend/save_files.c (array)",
+  "game/frontend/screens.c (array)",
+  "game/frontend/showcase.c (array)",
+  "game/frontend/standings.c (array)",
+  "game/frontend/tgv_frame.c (array)",
+  "game/frontend/tgv_player.c (array)",
+  "game/frontend/tournament_pick.c (array)",
+  "game/frontend/tournament_variants.c (array)",
+  "game/frontend/track_list.c (array)",
+  "game/frontend/track_page_glue.c (array)",
+  "game/frontend/track_results.c (array)",
+  "game/frontend/unlock_level.c (array)",
+  "game/frontend/yes_no_box.c (array)"
+ ],
+ "game/sys/port_profile.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/central_glue_results.c (array)",
+  "game/frontend/extras_menu.c (array)",
+  "game/frontend/graphics_own.c (array)",
+  "game/frontend/link_banner.c (array)",
+  "game/frontend/link_mode.c (array)",
+  "game/frontend/menu_glue_extras.c (array)",
+  "game/frontend/menu_glue_private.h (array)",
+  "game/frontend/mode_choices.c (array)",
+  "game/frontend/replay_label.c (array)",
+  "game/frontend/unlock_level.c (array)",
+  "game/frontend/variant_rule.c (array)"
+ ],
+ "game/sys/port_settings.h": [
+  "game/frontend/best_times_pages.c (array)",
+  "game/frontend/card_marks.c (array)",
+  "game/frontend/central_banner.c (array)",
+  "game/frontend/central_glue_cups.c (array)",
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/central_glue_race.c (array)",
+  "game/frontend/fullscreen_toggle.c (array)",
+  "game/frontend/graphics_menu.h (array)",
+  "game/frontend/link_banner.c (array)",
+  "game/frontend/link_mode.c (array)",
+  "game/frontend/link_mode_glue.c (array)",
+  "game/frontend/link_rules.c (array)",
+  "game/frontend/menu_glue_private.h (array)",
+  "game/frontend/mode_choices.c (array)",
+  "game/frontend/records_glue.c (array)",
+  "game/frontend/records_route.c (array)",
+  "game/frontend/showcase_variants.c (array)",
+  "game/frontend/track_page.c (array)",
+  "game/frontend/track_page_glue.c (array)",
+  "game/frontend/track_select.c (array)",
+  "game/frontend/unlock_level.c (array)",
+  "game/frontend/usage_race.c (array)",
+  "game/frontend/variant_rule.c (array)"
+ ],
+ "game/sys/port_stats.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)"
+ ],
+ "game/sys/port_usage.h": [
+  "game/frontend/central_glue_results.c (array)",
+  "game/frontend/link_central.c (array)",
+  "game/frontend/menu_glue.c (array)",
+  "game/frontend/menu_glue_extras.c (array)",
+  "game/frontend/menu_glue_network.c (array)"
+ ],
+ "game/sys/race_records.h": [
+  "game/frontend/best_times_pages.c (array)",
+  "game/frontend/best_times_pages.h (array)",
+  "game/frontend/records_glue.c (array)",
+  "game/frontend/records_import.c (array)",
+  "game/frontend/records_route.h (array)",
+  "game/frontend/results_screen.h (array)"
+ ],
+ "game/sys/race_records_added.h": [
+  "game/frontend/car_records.c (array)",
+  "game/frontend/records_glue.c (array)",
+  "game/frontend/records_route.c (array)"
+ ],
+ "game/sys/race_records_merge.h": [
+  "game/frontend/best_times_pages.c (array)",
+  "game/frontend/records_route.c (array)"
+ ],
+ "game/sys/race_records_tracks.h": [
+  "game/frontend/best_times_pages.c (array)",
+  "game/frontend/car_records.c (array)",
+  "game/frontend/central_glue_race.c (array)",
+  "game/frontend/records_glue.c (array)",
+  "game/frontend/records_route.c (array)",
+  "game/frontend/results_screen.c (array)"
+ ],
+ "game/sys/resource.h": [
+  "game/frontend/added_best_art_bank.c (array)",
+  "game/frontend/added_card_glue.c (array)",
+  "game/frontend/added_gallery_glue.c (array)",
+  "game/frontend/boot_relief_glue.c (array)",
+  "game/frontend/car_records_screen.c (array)",
+  "game/frontend/central_draw.c (array)",
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/config.c (array)",
+  "game/frontend/content_dialog_glue.c (array)",
+  "game/frontend/credits_pages_glue.c (array)",
+  "game/frontend/ea_lib.c (array)",
+  "game/frontend/intro_glue.c (array)",
+  "game/frontend/link_central.c (array)",
+  "game/frontend/link_game.c (array)",
+  "game/frontend/link_mode_glue.c (array)",
+  "game/frontend/link_session.c (array)",
+  "game/frontend/lunar_art_glue.c (array)",
+  "game/frontend/menu_audio.c (array)",
+  "game/frontend/menu_glue_private.h (array)",
+  "game/frontend/records_import.c (array)",
+  "game/frontend/save_files.c (array)",
+  "game/frontend/screens.c (array)",
+  "game/frontend/tgv_player.c (array)",
+  "game/frontend/track_page_glue.c (array)"
+ ],
+ "game/sys/reverse_track.h": [
+  "game/frontend/central_glue_choice.c (array)",
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/link_rules.c (array)",
+  "game/frontend/records_glue.c (array)",
+  "game/frontend/records_route.c (array)",
+  "game/frontend/track_page_glue.c (array)"
+ ],
+ "game/sys/shape_bank.h": [
+  "game/frontend/ea_lib.c (array)"
+ ],
+ "game/sys/text.h": [
+  "game/frontend/added_gallery_draw.c (array)",
+  "game/frontend/added_gallery_glue.c (array)",
+  "game/frontend/best_times_pages.c (array)",
+  "game/frontend/boot_screen_glue.c (array)",
+  "game/frontend/car_card_marks.c (array)",
+  "game/frontend/car_records_screen.c (array)",
+  "game/frontend/car_records_view.c (array)",
+  "game/frontend/card_overlay_glue.c (array)",
+  "game/frontend/central_banner.c (array)",
+  "game/frontend/central_glue.c (array)",
+  "game/frontend/central_glue_cups.c (array)",
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/central_glue_results.c (array)",
+  "game/frontend/central_glue_setup.c (array)",
+  "game/frontend/central_glue_tracks.c (array)",
+  "game/frontend/central_options_text.c (array)",
+  "game/frontend/central_pages.c (array)",
+  "game/frontend/content_dialog_glue.c (array)",
+  "game/frontend/credits_pages_draw.c (array)",
+  "game/frontend/credits_pages_glue.c (array)",
+  "game/frontend/gallery_label.c (array)",
+  "game/frontend/menu_glue.c (array)",
+  "game/frontend/menu_glue_private.h (array)",
+  "game/frontend/track_page_glue.c (array)",
+  "game/frontend/track_select.c (array)",
+  "game/frontend/ui_kit.c (array)"
+ ],
+ "game/sys/text_label.h": [
+  "game/frontend/car_records_view.c (array)",
+  "game/frontend/gallery_label.c (array)"
+ ],
+ "game/sys/timer.h": [
+  "game/frontend/boot_screen_glue.c (array)",
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/credits_pages_glue.c (array)",
+  "game/frontend/link_central.c (array)",
+  "game/frontend/link_game.c (array)",
+  "game/frontend/link_session.c (array)",
+  "game/frontend/menu_audio.c (array)",
+  "game/frontend/menu_glue_private.h (array)",
+  "game/frontend/screens.c (array)"
+ ],
+ "game/sys/tournament_file.h": [
+  "game/frontend/added_card_glue.c (array)",
+  "game/frontend/central_glue_cups.c (array)",
+  "game/frontend/tournament_pick.h (array)"
+ ],
+ "game/sys/tournament_progress.h": [
+  "game/frontend/tournament_cup.h (array)",
+  "game/frontend/tournament_pick.h (array)"
+ ],
+ "game/sys/track_pieces.h": [
+  "game/frontend/central_glue.c (array)",
+  "game/frontend/central_glue_games.c (array)",
+  "game/frontend/central_glue_setup.c (array)",
+  "game/frontend/central_glue_tracks.c (array)"
+ ],
+ "game/sys/track_registry.h": [
+  "game/frontend/added_card_glue.c (array)",
+  "game/frontend/after_race.c (array)",
+  "game/frontend/best_times.c (array)",
+  "game/frontend/best_times_pages.c (array)",
+  "game/frontend/car_records_view.c (array)",
+  "game/frontend/card_marks.c (array)",
+  "game/frontend/card_overlay_glue.c (array)",
+  "game/frontend/central.c (array)",
+  "game/frontend/central_draw.c (array)",
+  "game/frontend/central_glue.c (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/central_glue_race.c (array)",
+  "game/frontend/central_glue_results.c (array)",
+  "game/frontend/central_glue_setup.c (array)",
+  "game/frontend/central_glue_tracks.c (array)",
+  "game/frontend/central_select.c (array)",
+  "game/frontend/config_dat.c (array)",
+  "game/frontend/menu_race.c (array)",
+  "game/frontend/options_menu.c (array)",
+  "game/frontend/race_settings.c (array)",
+  "game/frontend/records_glue.c (array)",
+  "game/frontend/results_screen.c (array)",
+  "game/frontend/standings.c (array)",
+  "game/frontend/track_list.c (array)",
+  "game/frontend/track_page_glue.c (array)",
+  "game/frontend/track_select.c (array)"
+ ],
+ "game/sys/usage_counts.h": [
+  "game/frontend/central_glue.c (array)",
+  "game/frontend/central_glue_games.c (array)",
+  "game/frontend/central_glue_options.c (array)",
+  "game/frontend/central_glue_setup.c (array)",
+  "game/frontend/central_glue_tracks.c (array)",
+  "game/frontend/extras_menu.c (array)",
+  "game/frontend/menu_glue.c (array)",
+  "game/frontend/menu_glue_dialogs.c (array)"
+ ],
+ "game/sys/usage_run.h": [
+  "game/frontend/menu_glue_extras.c (array)"
+ ],
+ "game/sys/video.h": [
+  "game/frontend/added_gallery_glue.c (array)",
+  "game/frontend/boot_screen_glue.c (array)",
+  "game/frontend/car_records_screen.c (array)",
+  "game/frontend/car_records_view.c (array)",
+  "game/frontend/card_overlay_glue.c (array)",
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/content_dialog_glue.c (array)",
+  "game/frontend/credits_pages_glue.c (array)",
+  "game/frontend/ea_lib.c (array)",
+  "game/frontend/intro_glue.c (array)",
+  "game/frontend/menu_glue_private.h (array)",
+  "game/frontend/screens.c (array)",
+  "game/frontend/tgv_player.c (array)",
+  "game/frontend/track_page_glue.c (array)"
+ ],
+ "game/viewer/drive_audio.h": [
+  "game/frontend/menu_audio.c (array)",
+  "game/frontend/tgv_player.c (array)"
+ ],
+ "game/viewer/drive_joy.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_options.c (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/config.c (array)"
+ ],
+ "game/viewer/drive_livery.h": [
+  "game/frontend/showcase_variants.c (array)"
+ ],
+ "game/viewer/drive_session.h": [
+  "game/frontend/link_rules.c (array)"
+ ],
+ "game/viewer/drive_slide.h": [
+  "game/frontend/added_gallery_glue.c (array)"
+ ],
+ "game/viewer/drive_told.h": [
+  "game/frontend/usage_race.h (array)"
+ ],
+ "game/viewer/screen_layout.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)"
+ ],
+ "game/viewer/track_viewer.h": [
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/intro_glue.c (array)",
+  "game/frontend/link_race.c (array)",
+  "game/frontend/menu_glue_dialogs.c (array)"
+ ],
+ "gamedata/replay/replay.rpl": [
+  "game/frontend/game_file.c (array)"
+ ],
+ "gamedata\\replay\\%s": [
+  "game/frontend/intro.c (array)"
+ ],
+ "gcop%d.tgv": [
+  "game/frontend/cop_stop.c (array)"
+ ],
+ "gen": [
+  "game/frontend/showcase.c (array)",
+  "game/frontend/showcase_pages.c (array)"
+ ],
+ "guest": [
+  "game/frontend/usage_race.c (array)"
+ ],
+ "han1": [
+  "game/frontend/showcase_figures.c (array)"
+ ],
+ "hand": [
+  "game/frontend/showcase_figures.c (array)"
+ ],
+ "hard": [
+  "game/frontend/usage_race.c (array)"
+ ],
+ "hbkd": [
+  "game/frontend/controls_menu.c (array)"
+ ],
+ "hbkl": [
+  "game/frontend/controls_menu.c (array)"
+ ],
+ "highlight": [
+  "game/frontend/replay_label.c (array)"
+ ],
+ "higm": [
+  "game/frontend/after_race.c (array)",
+  "game/frontend/next_segment.c (array)"
+ ],
+ "his": [
+  "game/frontend/showcase.c (array)",
+  "game/frontend/showcase_pages.c (array)"
+ ],
+ "hlen": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "hlst die Strecke": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "hnkd": [
+  "game/frontend/controls_menu.c (array)"
+ ],
+ "hnkl": [
+  "game/frontend/controls_menu.c (array)"
+ ],
+ "host": [
+  "game/frontend/menu_glue_network.c (array)",
+  "game/frontend/menu_glue_network.c (array)",
+  "game/frontend/menu_glue_network.c (array)",
+  "game/frontend/menu_glue_network.c (array)",
+  "game/frontend/menu_glue_network.c (array)",
+  "game/frontend/usage_race.c (array)"
+ ],
+ "host_failed": [
+  "game/frontend/menu_glue_network.c (array)",
+  "game/frontend/menu_glue_network.c (array)",
+  "game/frontend/menu_glue_network.c (array)",
+  "game/frontend/menu_glue_network.c (array)"
+ ],
+ "host_port": [
+  "game/frontend/host_glue.c (array)"
+ ],
+ "iart/instinst.qfs": [
+  "game/frontend/boot_relief.c (array)"
+ ],
+ "iart/instunin.qfs": [
+  "game/frontend/boot_relief.c (array)"
+ ],
+ "iart/instvido.qfs": [
+  "game/frontend/boot_relief.c (array)"
+ ],
+ "in diesem Netzwerk:": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "internet": [
+  "game/frontend/host_glue.c (array)",
+  "game/frontend/host_glue.c (array)",
+  "game/frontend/menu_glue_network.c (array)"
+ ],
+ "inverse": [
+  "game/frontend/tournament_variants.c (array)"
+ ],
+ "join": [
+  "game/frontend/link_central.c (array)",
+  "game/frontend/menu_glue_network.c (array)",
+  "game/frontend/menu_glue_network.c (array)",
+  "game/frontend/menu_glue_network.c (array)"
+ ],
+ "kVGT": [
+  "game/frontend/tgv_player.c (array)"
+ ],
+ "key": [
+  "game/frontend/join_glue.c (array)"
+ ],
+ "km/h": [
+  "game/frontend/extras_menu.c (array)",
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "lan": [
+  "game/frontend/host_glue.c (array)",
+  "game/frontend/host_glue.c (array)",
+  "game/frontend/menu_glue_network.c (array)"
+ ],
+ "lapd": [
+  "game/frontend/circuit_results.c (array)",
+  "game/frontend/track_select.c (array)"
+ ],
+ "lapl": [
+  "game/frontend/circuit_results.c (array)"
+ ],
+ "left": [
+  "game/frontend/showcase_figures.c (array)"
+ ],
+ "loam": [
+  "game/frontend/check_options.c (array)",
+  "game/frontend/load_save.c (array)",
+  "game/frontend/load_save.c (array)",
+  "game/frontend/load_save2.c (array)"
+ ],
+ "lostbst": [
+  "game/frontend/best_times.c (array)"
+ ],
+ "lunar_springs": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "manual": [
+  "game/frontend/usage_race.c (array)"
+ ],
+ "me": [
+  "game/frontend/usage_race.c (array)"
+ ],
+ "mec": [
+  "game/frontend/showcase.c (array)",
+  "game/frontend/showcase_figures.c (array)"
+ ],
+ "midd": [
+  "game/frontend/track_select_data.h (array)"
+ ],
+ "midl": [
+  "game/frontend/track_page_row.c (array)",
+  "game/frontend/track_select_data.h (array)"
+ ],
+ "mirror": [
+  "game/frontend/tournament_variants.c (array)"
+ ],
+ "modd": [
+  "game/frontend/item_art.c (array)"
+ ],
+ "modl": [
+  "game/frontend/item_art.c (array)"
+ ],
+ "monocypher.h": [
+  "game/frontend/join_form.c (array)"
+ ],
+ "mord": [
+  "game/frontend/track_select_data.h (array)"
+ ],
+ "morl": [
+  "game/frontend/track_page_row.c (array)",
+  "game/frontend/track_select_data.h (array)"
+ ],
+ "mph": [
+  "game/frontend/extras_menu.c (array)",
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "nd": [
+  "game/frontend/tournament_pick.c (array)"
+ ],
+ "net": [
+  "game/frontend/central_glue_results.c (array)"
+ ],
+ "net_host_port.txt": [
+  "game/frontend/host_port.h (array)"
+ ],
+ "net_host_port_lan.txt": [
+  "game/frontend/host_port.h (array)"
+ ],
+ "netd": [
+  "game/frontend/item_art.c (array)"
+ ],
+ "netl": [
+  "game/frontend/item_art.c (array)"
+ ],
+ "nexd": [
+  "game/frontend/showcase_figures.c (array)",
+  "game/frontend/showcase_pages.c (array)"
+ ],
+ "nexl": [
+  "game/frontend/gallery_layout.c (array)",
+  "game/frontend/showcase_figures.c (array)",
+  "game/frontend/showcase_pages.c (array)"
+ ],
+ "night": [
+  "game/frontend/usage_race.c (array)"
+ ],
+ "no 640 x 480 bgnd": [
+  "game/frontend/added_best_art.c (array)"
+ ],
+ "no room": [
+  "game/frontend/added_best_art.c (array)",
+  "game/frontend/lunar_art.c (array)"
+ ],
+ "no_answer": [
+  "game/frontend/menu_glue_network.c (array)"
+ ],
+ "none yet": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "not a replay": [
+  "game/frontend/central_glue_games.c (array)"
+ ],
+ "off": [
+  "game/frontend/menu_audio.c (array)"
+ ],
+ "ok": [
+  "game/frontend/menu_glue_network.c (array)",
+  "game/frontend/menu_glue_network.c (array)"
+ ],
+ "on": [
+  "game/frontend/menu_audio.c (array)"
+ ],
+ "on this network:": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "only in Restomod": [
+  "game/frontend/controls_plus_private.h (array)"
+ ],
+ "only when cheat enabled": [
+  "game/frontend/controls_plus_private.h (array)"
+ ],
+ "only with 360 camera": [
+  "game/frontend/controls_plus_private.h (array)"
+ ],
+ "opened": [
+  "game/frontend/menu_glue.c (array)"
+ ],
+ "opn1": [
+  "game/frontend/added_gallery_setup.c (array)"
+ ],
+ "option/audio.fsh": [
+  "game/frontend/audio_menu.c (array)"
+ ],
+ "option/audio.inv": [
+  "game/frontend/audio_menu.c (array)"
+ ],
+ "option/cntrlset.inv": [
+  "game/frontend/controls_menu.c (array)",
+  "game/frontend/controls_menu.c (array)"
+ ],
+ "option/cntrlset.qfs": [
+  "game/frontend/controls_menu.c (array)",
+  "game/frontend/title_art.c (array)"
+ ],
+ "option/graphics.inv": [
+  "game/frontend/graphics_menu.c (array)",
+  "game/frontend/graphics_own.c (array)"
+ ],
+ "option/graphics.qfs": [
+  "game/frontend/graphics_menu.c (array)",
+  "game/frontend/graphics_own.c (array)",
+  "game/frontend/item_art.c (array)",
+  "game/frontend/title_art.c (array)"
+ ],
+ "option/loadanim.qfs": [
+  "game/frontend/added_gallery_glue.c (array)",
+  "game/frontend/game_list.c (array)",
+  "game/frontend/menu_glue_setup.c (array)"
+ ],
+ "option/loadsave.inv": [
+  "game/frontend/load_save.c (array)",
+  "game/frontend/load_save2.c (array)"
+ ],
+ "option/loadsave.qfs": [
+  "game/frontend/load_save.c (array)",
+  "game/frontend/load_save2.c (array)"
+ ],
+ "option/netset.qfs": [
+  "game/frontend/menu_glue_network.c (array)",
+  "game/frontend/menu_glue_network.c (array)"
+ ],
+ "option/options.inv": [
+  "game/frontend/options_menu.c (array)"
+ ],
+ "option/options.qfs": [
+  "game/frontend/central_options_text.c (array)",
+  "game/frontend/options_menu.c (array)"
+ ],
+ "optl": [
+  "game/frontend/central_draw.c (array)"
+ ],
+ "others": [
+  "game/frontend/usage_race.c (array)"
+ ],
+ "paint_shine": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "per": [
+  "game/frontend/showcase.c (array)",
+  "game/frontend/showcase_figures.c (array)"
+ ],
+ "platform/platform.h": [
+  "game/frontend/boot_screen_glue.c (array)",
+  "game/frontend/config.c (array)",
+  "game/frontend/intro_glue.c (array)",
+  "game/frontend/menu_audio.c (array)",
+  "game/frontend/tgv_player.c (array)"
+ ],
+ "played": [
+  "game/frontend/menu_audio.c (array)"
+ ],
+ "pred": [
+  "game/frontend/showcase_figures.c (array)",
+  "game/frontend/showcase_pages.c (array)"
+ ],
+ "prel": [
+  "game/frontend/gallery_layout.c (array)",
+  "game/frontend/showcase_figures.c (array)",
+  "game/frontend/showcase_pages.c (array)"
+ ],
+ "quit": [
+  "game/frontend/usage_race.c (array)"
+ ],
+ "race": [
+  "game/frontend/central_glue_results.c (array)"
+ ],
+ "rain": [
+  "game/frontend/usage_race.c (array)"
+ ],
+ "rally": [
+  "game/frontend/tournament_variants.c (array)"
+ ],
+ "rd": [
+  "game/frontend/tournament_pick.c (array)"
+ ],
+ "render_bands": [
+  "game/frontend/graphics_own.c (array)"
+ ],
+ "render_scale": [
+  "game/frontend/graphics_own.c (array)"
+ ],
+ "replay": [
+  "game/frontend/replay_label.c (array)"
+ ],
+ "repm": [
+  "game/frontend/after_race.c (array)",
+  "game/frontend/next_segment.c (array)"
+ ],
+ "righ": [
+  "game/frontend/showcase_figures.c (array)"
+ ],
+ "rival.png": [
+  "game/frontend/added_card.c (array)",
+  "game/frontend/added_card_glue.c (array)"
+ ],
+ "rustbst": [
+  "game/frontend/central_glue.c (array)"
+ ],
+ "rustsel": [
+  "game/frontend/central_glue.c (array)"
+ ],
+ "savm": [
+  "game/frontend/load_save.c (array)",
+  "game/frontend/load_save.c (array)",
+  "game/frontend/load_save2.c (array)"
+ ],
+ "second_livery": [
+  "game/frontend/showcase_variants.c (array)"
+ ],
+ "segt": [
+  "game/frontend/standings.c (array)"
+ ],
+ "silent": [
+  "game/frontend/menu_audio.c (array)"
+ ],
+ "sind": [
+  "game/frontend/item_art.c (array)"
+ ],
+ "sinl": [
+  "game/frontend/item_art.c (array)",
+  "game/frontend/menu_glue.c (array)"
+ ],
+ "snow": [
+  "game/frontend/usage_race.c (array)"
+ ],
+ "sparks": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "st": [
+  "game/frontend/tournament_pick.c (array)"
+ ],
+ "stats/finstnd.qfs": [
+  "game/frontend/standings.c (array)"
+ ],
+ "stats/sgmtstnd.qfs": [
+  "game/frontend/standings.c (array)"
+ ],
+ "stats/standbst.inv": [
+  "game/frontend/best_totals_screen.c (array)",
+  "game/frontend/standings.c (array)"
+ ],
+ "stats/standbst.qfs": [
+  "game/frontend/best_totals_screen.c (array)"
+ ],
+ "stats/standlo1.inv": [
+  "game/frontend/circuit_results.c (array)"
+ ],
+ "stats/standlo1.qfs": [
+  "game/frontend/circuit_results.c (array)"
+ ],
+ "stats/standlo2.inv": [
+  "game/frontend/lap_times.c (array)"
+ ],
+ "stats/standlo2.qfs": [
+  "game/frontend/lap_times.c (array)"
+ ],
+ "stats/standseg.inv": [
+  "game/frontend/results_screen.c (array)"
+ ],
+ "stats/standseg.qfs": [
+  "game/frontend/results_screen.c (array)"
+ ],
+ "stats/standtrk.inv": [
+  "game/frontend/track_results.c (array)"
+ ],
+ "stats/standtrk.qfs": [
+  "game/frontend/track_results.c (array)"
+ ],
+ "stats/trmtstnd.qfs": [
+  "game/frontend/item_art.c (array)",
+  "game/frontend/standings.c (array)",
+  "game/frontend/title_art.c (array)"
+ ],
+ "storm": [
+  "game/frontend/usage_race.c (array)"
+ ],
+ "th": [
+  "game/frontend/tournament_pick.c (array)"
+ ],
+ "the Warrior's card": [
+  "game/frontend/added_card_glue.c (array)"
+ ],
+ "the Warrior's rival card": [
+  "game/frontend/added_card_glue.c (array)"
+ ],
+ "the bank is not built: %s": [
+  "game/frontend/lunar_art.c (array)"
+ ],
+ "third_party/monocypher/monocypher.h": [
+  "game/frontend/addr_box.c (array)",
+  "game/frontend/content_dialog_glue.c (array)",
+  "game/frontend/join_glue.c (array)",
+  "game/frontend/link_game.c (array)",
+  "game/frontend/link_game.c (array)",
+  "game/frontend/menu_glue_network.c (array)"
+ ],
+ "title.qfs": [
+  "game/frontend/boot_relief_glue.c (array)",
+  "game/frontend/frame_bench.c (array)"
+ ],
+ "tnfs_version.h": [
+  "game/frontend/boot_screen_glue.c (array)",
+  "game/frontend/central_glue_ops.h (array)",
+  "game/frontend/central_glue_private.h (array)",
+  "game/frontend/menu_glue_private.h (array)"
+ ],
+ "to HOST IP.": [
+  "game/frontend/net_texts.c (array)"
+ ],
+ "track": [
+  "game/frontend/mode_choices.c (array)"
+ ],
+ "tracksel/": [
+  "game/frontend/added_best_art_bank.c (array)"
+ ],
+ "tracksel/rustbst.qfs": [
+  "game/frontend/lunar_art_glue.c (array)"
+ ],
+ "tracksel/rustsel.qfs": [
+  "game/frontend/lunar_art_glue.c (array)"
+ ],
+ "tropbst": [
+  "game/frontend/best_times.c (array)"
+ ],
+ "undefined": [
+  "game/frontend/boot_quant.c (array)",
+  "game/frontend/boot_relief_ops.c (array)"
+ ],
+ "unknown_track": [
+  "game/frontend/link_central.c (array)"
+ ],
+ "update/usage.h": [
+  "game/frontend/usage_race.h (array)"
+ ],
+ "v%s - by %s": [
+  "game/frontend/added_gallery.c (array)"
+ ],
+ "vertbst": [
+  "game/frontend/best_times.c (array)"
+ ],
+ "view only": [
+  "game/frontend/central_draw.c (call)"
+ ],
+ "vwhm": [
+  "game/frontend/load_save.c (array)",
+  "game/frontend/load_save2.c (array)"
+ ],
+ "vwrm": [
+  "game/frontend/load_save.c (array)",
+  "game/frontend/load_save2.c (array)"
+ ],
+ "warrior_rival": [
+  "game/frontend/extras_menu.c (array)"
+ ],
+ "watch": [
+  "game/frontend/link_central.c (array)",
+  "game/frontend/menu_glue_network.c (array)",
+  "game/frontend/menu_glue_network.c (array)",
+  "game/frontend/menu_glue_network.c (array)",
+  "game/frontend/usage_race.c (array)"
+ ],
+ "who made it": [
+  "game/frontend/credits_pages.c (array)"
+ ],
+ "with EA Canada": [
+  "game/frontend/credits_pages.c (array)"
+ ]
+}

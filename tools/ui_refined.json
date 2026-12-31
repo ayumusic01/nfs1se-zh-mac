@@ -1,0 +1,1757 @@
+{
+ "!pal": [
+  "game/frontend/added_best_art.c",
+  "game/frontend/added_gallery_setup.c",
+  "game/frontend/added_gallery_setup.c"
+ ],
+ "no room": [
+  "game/frontend/added_best_art.c",
+  "game/frontend/lunar_art.c"
+ ],
+ "out of memory": [
+  "game/frontend/added_card.c",
+  "game/sys/resource.c"
+ ],
+ "a tournament's card": [
+  "game/frontend/added_card_glue.c"
+ ],
+ "by %s": [
+  "game/frontend/added_gallery.c"
+ ],
+ "Traction control": [
+  "game/frontend/added_gallery_draw.c",
+  "game/frontend/menu_glue_setup.c"
+ ],
+ "opn%d": [
+  "game/frontend/added_gallery_setup.c",
+  "game/frontend/game_list.c",
+  "game/frontend/game_list.c"
+ ],
+ "Cannot change audio mode in Multi-player modes.": [
+  "game/frontend/audio_menu.c"
+ ],
+ "Changing audio mode": [
+  "game/frontend/audio_menu.c"
+ ],
+ "Wechsle audio-modus": [
+  "game/frontend/audio_menu.c"
+ ],
+ "BEST LAP": [
+  "game/frontend/best_times_pages.c",
+  "game/frontend/best_times_pages.c"
+ ],
+ "NO CHEATS": [
+  "game/frontend/best_times_pages.c",
+  "game/frontend/records_route.c",
+  "game/frontend/records_route.c"
+ ],
+ "NO RECORDS": [
+  "game/frontend/best_times_pages.c",
+  "game/frontend/best_times_pages.c",
+  "game/frontend/best_times_pages.c"
+ ],
+ "OPEN ROAD": [
+  "game/frontend/best_times_pages.c"
+ ],
+ "SEGMENT %d": [
+  "game/frontend/best_times_pages.c",
+  "game/frontend/results_screen.c",
+  "game/frontend/standings.c"
+ ],
+ "TOP 10": [
+  "game/frontend/best_times_pages.c",
+  "game/frontend/best_times_pages.c"
+ ],
+ "A restomod of The Need for Speed SE": [
+  "game/frontend/boot_screen.c"
+ ],
+ "Bytes & Rust": [
+  "game/frontend/boot_screen.c",
+  "game/frontend/credits_pages.c"
+ ],
+ "Unofficial. Not affiliated with Electronic Arts": [
+  "game/frontend/boot_screen.c",
+  "game/frontend/credits_pages.c"
+ ],
+ "BEST TIME": [
+  "game/frontend/car_records_view.c"
+ ],
+ "Best Times": [
+  "game/frontend/car_records_view.c"
+ ],
+ "TOP SPEED": [
+  "game/frontend/car_records_view.c"
+ ],
+ "ABS: %s": [
+  "game/frontend/card_marks.c"
+ ],
+ "TC: %s": [
+  "game/frontend/card_marks.c"
+ ],
+ "Exit game ?": [
+  "game/frontend/central.c",
+  "game/frontend/central_keys.c"
+ ],
+ "Spiel verlassen ?": [
+  "game/frontend/central.c",
+  "game/frontend/central_keys.c"
+ ],
+ "CHEATS ENABLED": [
+  "game/frontend/central_banner.c"
+ ],
+ "view only": [
+  "game/frontend/central_draw.c"
+ ],
+ "Quit tournament ?": [
+  "game/frontend/central_glue.c",
+  "game/frontend/central_keys.c"
+ ],
+ "Wettkampf beenden ?": [
+  "game/frontend/central_glue.c",
+  "game/frontend/central_keys.c"
+ ],
+ "Strecke bereits fertiggestellt": [
+  "game/frontend/central_select.c"
+ ],
+ "Best Time%s": [
+  "game/frontend/circuit_results.c",
+  "game/frontend/results_screen.c",
+  "game/frontend/track_results.c"
+ ],
+ "Bestzeit%s": [
+  "game/frontend/circuit_results.c",
+  "game/frontend/results_screen.c",
+  "game/frontend/track_results.c"
+ ],
+ "Button1/Button2": [
+  "game/frontend/controls_menu.c",
+  "game/frontend/controls_menu.c"
+ ],
+ "Taste1/Taste2": [
+  "game/frontend/controls_menu.c",
+  "game/frontend/controls_menu.c"
+ ],
+ "Gamepad only": [
+  "game/frontend/controls_plus.c"
+ ],
+ "Key not available": [
+  "game/frontend/controls_plus.c"
+ ],
+ "Not supported": [
+  "game/frontend/controls_plus.c"
+ ],
+ "Wheel only": [
+  "game/frontend/controls_plus.c"
+ ],
+ "Auto (%s)": [
+  "game/frontend/controls_plus_draw.c"
+ ],
+ "Device type": [
+  "game/frontend/controls_plus_draw.c"
+ ],
+ "In-race hotkeys": [
+  "game/frontend/controls_plus_draw.c",
+  "game/frontend/controls_plus_private.h"
+ ],
+ "Input test": [
+  "game/frontend/controls_plus_draw.c"
+ ],
+ "Input test: D-pad leaves": [
+  "game/frontend/controls_plus_draw.c"
+ ],
+ "Invert FFB": [
+  "game/frontend/controls_plus_draw.c"
+ ],
+ "No controller": [
+  "game/frontend/controls_plus_draw.c"
+ ],
+ "No controller found": [
+  "game/frontend/controls_plus_draw.c"
+ ],
+ "Open the controls folder": [
+  "game/frontend/controls_plus_draw.c"
+ ],
+ "Press a key...": [
+  "game/frontend/controls_plus_draw.c"
+ ],
+ "Restore all defaults": [
+  "game/frontend/controls_plus_draw.c"
+ ],
+ "Strong forces hide each other": [
+  "game/frontend/controls_plus_draw.c"
+ ],
+ "3D render stats": [
+  "game/frontend/controls_plus_private.h",
+  "game/frontend/extras_menu.c"
+ ],
+ "Alt+Ctrl+1 to 8": [
+  "game/frontend/controls_plus_private.h"
+ ],
+ "Alt+Enter": [
+  "game/frontend/controls_plus_private.h"
+ ],
+ "Auto: %s": [
+  "game/frontend/controls_plus_private.h"
+ ],
+ "Auto: none connected": [
+  "game/frontend/controls_plus_private.h"
+ ],
+ "Brake curve": [
+  "game/frontend/controls_plus_private.h"
+ ],
+ "Brake dead zone": [
+  "game/frontend/controls_plus_private.h"
+ ],
+ "Brake end stop": [
+  "game/frontend/controls_plus_private.h"
+ ],
+ "Cmd+Ctrl+F": [
+  "game/frontend/controls_plus_private.h"
+ ],
+ "Controls Setup": [
+  "game/frontend/controls_plus_private.h",
+  "game/frontend/title_art.c"
+ ],
+ "Cycle HUDs and dials on and off": [
+  "game/frontend/controls_plus_private.h"
+ ],
+ "Dash map": [
+  "game/frontend/controls_plus_private.h",
+  "game/sys/control_map.c"
+ ],
+ "Dead zone": [
+  "game/frontend/controls_plus_private.h"
+ ],
+ "End stop": [
+  "game/frontend/controls_plus_private.h"
+ ],
+ "Follow a car": [
+  "game/frontend/controls_plus_private.h"
+ ],
+ "Force feedback": [
+  "game/frontend/controls_plus_private.h"
+ ],
+ "Full screen": [
+  "game/frontend/controls_plus_private.h",
+  "game/frontend/graphics_plus.c"
+ ],
+ "Gas curve": [
+  "game/frontend/controls_plus_private.h"
+ ],
+ "Gas dead zone": [
+  "game/frontend/controls_plus_private.h"
+ ],
+ "Gas end stop": [
+  "game/frontend/controls_plus_private.h"
+ ],
+ "Ghost car on and off": [
+  "game/frontend/controls_plus_private.h"
+ ],
+ "Minimum force": [
+  "game/frontend/controls_plus_private.h"
+ ],
+ "NOT SET": [
+  "game/frontend/controls_plus_private.h"
+ ],
+ "Police radar": [
+  "game/frontend/controls_plus_private.h",
+  "game/sys/control_map.c"
+ ],
+ "Press a button or axis...": [
+  "game/frontend/controls_plus_private.h"
+ ],
+ "Press a button or move an axis...": [
+  "game/frontend/controls_plus_private.h"
+ ],
+ "Rear-view mirror": [
+  "game/frontend/controls_plus_private.h",
+  "game/sys/control_map.c"
+ ],
+ "Replay of this race": [
+  "game/frontend/controls_plus_private.h"
+ ],
+ "Rev counter gauge on and off": [
+  "game/frontend/controls_plus_private.h"
+ ],
+ "Rival car markers": [
+  "game/frontend/controls_plus_private.h",
+  "game/frontend/extras_menu.c"
+ ],
+ "Road effects": [
+  "game/frontend/controls_plus_private.h"
+ ],
+ "Sound on and off": [
+  "game/frontend/controls_plus_private.h",
+  "game/sys/control_map.c"
+ ],
+ "Speed sensitivity (gamepad)": [
+  "game/frontend/controls_plus_private.h"
+ ],
+ "Steering curve": [
+  "game/frontend/controls_plus_private.h"
+ ],
+ "Steering force": [
+  "game/frontend/controls_plus_private.h"
+ ],
+ "Top HUD layout": [
+  "game/frontend/controls_plus_private.h"
+ ],
+ "Top HUD on and off": [
+  "game/frontend/controls_plus_private.h"
+ ],
+ "Tyre slip": [
+  "game/frontend/controls_plus_private.h"
+ ],
+ "Very soft": [
+  "game/frontend/controls_plus_private.h"
+ ],
+ "View distance": [
+  "game/frontend/controls_plus_private.h",
+  "game/sys/control_map.c"
+ ],
+ "Weight when slow": [
+  "game/frontend/controls_plus_private.h"
+ ],
+ "Wheel rotation": [
+  "game/frontend/controls_plus_private.h"
+ ],
+ "only in Restomod": [
+  "game/frontend/controls_plus_private.h"
+ ],
+ "bgn%d": [
+  "game/frontend/credits.c"
+ ],
+ "Code GPL-3.0-or-later": [
+  "game/frontend/credits_pages.c"
+ ],
+ "EA Canada": [
+  "game/frontend/credits_pages.c"
+ ],
+ "EA Seattle": [
+  "game/frontend/credits_pages.c"
+ ],
+ "For the people at EA Canada": [
+  "game/frontend/credits_pages.c"
+ ],
+ "Made with": [
+  "game/frontend/credits_pages.c"
+ ],
+ "Original game": [
+  "game/frontend/credits_pages.c"
+ ],
+ "Our data CC BY-SA 4.0": [
+  "game/frontend/credits_pages.c"
+ ],
+ "Pioneer Productions": [
+  "game/frontend/credits_pages.c"
+ ],
+ "Pioneer Productions and EA Seattle": [
+  "game/frontend/credits_pages.c"
+ ],
+ "Special Edition": [
+  "game/frontend/credits_pages.c"
+ ],
+ "Star us on GitHub": [
+  "game/frontend/credits_pages.c",
+  "game/frontend/extras_menu.c"
+ ],
+ "We kept it running.": [
+  "game/frontend/credits_pages.c"
+ ],
+ "and contributors": [
+  "game/frontend/credits_pages.c"
+ ],
+ "who made it": [
+  "game/frontend/credits_pages.c"
+ ],
+ "with EA Canada": [
+  "game/frontend/credits_pages.c"
+ ],
+ "Multiplayer is not in this version yet": [
+  "game/frontend/edition_rules.c"
+ ],
+ "Multiplayer needs the standard edition": [
+  "game/frontend/edition_rules.c"
+ ],
+ "Tournament needs the stock cars and tracks": [
+  "game/frontend/edition_rules.c"
+ ],
+ "1 cheat on": [
+  "game/frontend/extras_menu.c"
+ ],
+ "360 Camera": [
+  "game/frontend/extras_menu.c"
+ ],
+ "A again": [
+  "game/frontend/extras_menu.c"
+ ],
+ "All Tracks": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Also sessions and races, with a random ID": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Body shine": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Bumper view mirror": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Card badges (track, car)": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Checks for new versions, anonymous counts": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Clear map": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Customize Spirited Drive": [
+  "game/frontend/extras_menu.c",
+  "game/frontend/item_art.c",
+  "game/frontend/options_menu.c"
+ ],
+ "Dash view mirrors": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Explode mode": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Exterior views police radar": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Gear lever": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Ghost car": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Host's": [
+  "game/frontend/extras_menu.c",
+  "game/frontend/extras_menu.c"
+ ],
+ "Inside only": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Intro video": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Level %d": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Lunar Gravity": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Lunar Springs": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Lunar Springs Track": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Miscellaneous": [
+  "game/frontend/extras_menu.c"
+ ],
+ "New usage ID": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Nitro mode": [
+  "game/frontend/extras_menu.c"
+ ],
+ "No cheats on": [
+  "game/frontend/extras_menu.c"
+ ],
+ "No driving assists": [
+  "game/frontend/extras_menu.c"
+ ],
+ "No flip on crash": [
+  "game/frontend/extras_menu.c"
+ ],
+ "No reflection": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Nothing is sent": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Off (level 2)": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Off (no Lunar)": [
+  "game/frontend/extras_menu.c"
+ ],
+ "On (edition)": [
+  "game/frontend/extras_menu.c"
+ ],
+ "On (level)": [
+  "game/frontend/extras_menu.c"
+ ],
+ "On-screen keyboard": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Only updates": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Open the log folder": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Particle effects": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Pedal and steering gauges": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Police car": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Police radar beep": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Replay cameras in race mode": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Restomod only": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Restore profile defaults": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Return again": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Rev counter gauge": [
+  "game/frontend/extras_menu.c",
+  "game/sys/control_map.c"
+ ],
+ "Right panel": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Single player": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Single race": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Speed units": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Start Screen": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Time trial": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Turbo mode": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Unlock Level": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Unlocks and mods": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Usage ID: %s": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Usage data": [
+  "game/frontend/extras_menu.c"
+ ],
+ "VHS replay": [
+  "game/frontend/extras_menu.c"
+ ],
+ "VHS replay display": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Warrior Player Car": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Warrior Rival Car": [
+  "game/frontend/extras_menu.c"
+ ],
+ "none yet": [
+  "game/frontend/extras_menu.c"
+ ],
+ "Exit to system ?": [
+  "game/frontend/frontend_loop.c",
+  "game/frontend/game_mode.c",
+  "game/frontend/menu_glue_dialogs.c"
+ ],
+ "Keinen Netzwerk-Service gefunden.": [
+  "game/frontend/frontend_loop.c",
+  "game/race/race_net_services.c"
+ ],
+ "No network services found.": [
+  "game/frontend/frontend_loop.c",
+  "game/race/race_net_services.c"
+ ],
+ "Zur%cck zum system ?": [
+  "game/frontend/frontend_loop.c",
+  "game/frontend/game_mode.c",
+  "game/frontend/menu_glue_dialogs.c"
+ ],
+ "Cannot delete system replay": [
+  "game/frontend/game_list.c"
+ ],
+ "Delete game ?": [
+  "game/frontend/game_list.c"
+ ],
+ "Delete replay ?": [
+  "game/frontend/game_list.c"
+ ],
+ "Kann system-weiderholung nicht l%cschen": [
+  "game/frontend/game_list.c"
+ ],
+ "Load game ?": [
+  "game/frontend/game_list.c"
+ ],
+ "Spiel l%cschen ?": [
+  "game/frontend/game_list.c"
+ ],
+ "Spiel laden ?": [
+  "game/frontend/game_list.c"
+ ],
+ "Spielstand erfolgreich geladen": [
+  "game/frontend/game_list.c"
+ ],
+ "Weiderholung l%cschen ?": [
+  "game/frontend/game_list.c"
+ ],
+ "Connection Terminated": [
+  "game/frontend/game_mode.c",
+  "game/frontend/link_banner.c",
+  "game/frontend/link_session.c"
+ ],
+ "Single Player": [
+  "game/frontend/game_mode.c"
+ ],
+ "Verbindung abgebrochen": [
+  "game/frontend/game_mode.c",
+  "game/frontend/link_banner.c",
+  "game/frontend/link_game.c"
+ ],
+ "Distance Fog": [
+  "game/frontend/graphics_own.c"
+ ],
+ "Field Of View": [
+  "game/frontend/graphics_own.c"
+ ],
+ "Full Screen": [
+  "game/frontend/graphics_own.c"
+ ],
+ "Graphics Detail": [
+  "game/frontend/graphics_own.c",
+  "game/frontend/title_art.c"
+ ],
+ "Light Effects": [
+  "game/frontend/graphics_own.c"
+ ],
+ "Perspective Correction": [
+  "game/frontend/graphics_own.c"
+ ],
+ "Refresh Rate": [
+  "game/frontend/graphics_own.c"
+ ],
+ "Render Scale": [
+  "game/frontend/graphics_own.c"
+ ],
+ "Render Threads": [
+  "game/frontend/graphics_own.c"
+ ],
+ "Screen Format": [
+  "game/frontend/graphics_own.c"
+ ],
+ "Texture Filter": [
+  "game/frontend/graphics_own.c"
+ ],
+ "View Distance": [
+  "game/frontend/graphics_own.c"
+ ],
+ "Field of view": [
+  "game/frontend/graphics_plus.c"
+ ],
+ "Refresh rate": [
+  "game/frontend/graphics_plus.c"
+ ],
+ "Screen format": [
+  "game/frontend/graphics_plus.c"
+ ],
+ "UDP %d %s": [
+  "game/frontend/host_glue.c"
+ ],
+ "gamedata\\replay\\%s": [
+  "game/frontend/intro.c"
+ ],
+ "Pos 1": [
+  "game/frontend/key_name.c"
+ ],
+ "Strecke des Hosts unbekannt": [
+  "game/frontend/link_banner.c"
+ ],
+ "The host's track is not in this version": [
+  "game/frontend/link_banner.c"
+ ],
+ "Connecting to server...": [
+  "game/frontend/link_game.c"
+ ],
+ "Connection Aborted": [
+  "game/frontend/link_game.c",
+  "game/frontend/link_game.c",
+  "game/race/race_menu.c"
+ ],
+ "Connection Failed": [
+  "game/frontend/link_game.c"
+ ],
+ "Create Game Failed": [
+  "game/frontend/link_game.c"
+ ],
+ "Failed To Connect": [
+  "game/frontend/link_game.c"
+ ],
+ "Spiel erstellt": [
+  "game/frontend/link_game.c"
+ ],
+ "Spiel konnte nicht erstellt werden": [
+  "game/frontend/link_game.c"
+ ],
+ "Successfully connected": [
+  "game/frontend/link_game.c"
+ ],
+ "Verbinde an Server...": [
+  "game/frontend/link_game.c"
+ ],
+ "Verbinden fehlgeschlagen": [
+  "game/frontend/link_game.c"
+ ],
+ "Verbindung fehlgeschlagen": [
+  "game/frontend/link_game.c"
+ ],
+ "Verbindung hergestellt": [
+  "game/frontend/link_game.c"
+ ],
+ "Waiting for other players...": [
+  "game/frontend/link_game.c",
+  "game/race/race_menu.c"
+ ],
+ "Warte auf andere Spieler...": [
+  "game/frontend/link_game.c",
+  "game/race/race_menu.c"
+ ],
+ "Player Overflow": [
+  "game/frontend/link_messages.c"
+ ],
+ "Viewer Overflow": [
+  "game/frontend/link_messages.c"
+ ],
+ "Back in %s.": [
+  "game/frontend/link_mode.c"
+ ],
+ "(the invitation)": [
+  "game/frontend/menu_glue_network.c"
+ ],
+ "Host: off": [
+  "game/frontend/menu_glue_setup.c"
+ ],
+ "A Restomod '26 edition - %s - %s": [
+  "game/frontend/mode_choices.c"
+ ],
+ "Its name is too wide for this screen": [
+  "game/frontend/mode_choices.c"
+ ],
+ "Bitte Namen Eingeben": [
+  "game/frontend/name_box.c"
+ ],
+ "Please Enter Name": [
+  "game/frontend/name_box.c"
+ ],
+ "Kick this player out ?": [
+  "game/frontend/net_host.c"
+ ],
+ "Spieler ausschlie\\xe1": [
+  "game/frontend/net_host.c"
+ ],
+ "en?": [
+  "game/frontend/net_host.c"
+ ],
+ "Andere Version": [
+  "game/frontend/net_texts.c"
+ ],
+ "Andere Version abgewiesen.": [
+  "game/frontend/net_texts.c"
+ ],
+ "CONNECTION TYPE": [
+  "game/frontend/net_texts.c"
+ ],
+ "Check the IP, the port, the key.": [
+  "game/frontend/net_texts.c"
+ ],
+ "Connect to IP...": [
+  "game/frontend/net_texts.c"
+ ],
+ "Connecting...": [
+  "game/frontend/net_texts.c"
+ ],
+ "Connection to the host lost.": [
+  "game/frontend/net_texts.c"
+ ],
+ "Could not open the race.": [
+  "game/frontend/net_texts.c"
+ ],
+ "Dann Wagen w\\x84": [
+  "game/frontend/net_texts.c"
+ ],
+ "Deine Adresse": [
+  "game/frontend/net_texts.c"
+ ],
+ "Der Gastgeber hat das Spiel beendet.": [
+  "game/frontend/net_texts.c"
+ ],
+ "Different version": [
+  "game/frontend/net_texts.c"
+ ],
+ "Du hast das Rennen verlassen.": [
+  "game/frontend/net_texts.c"
+ ],
+ "Du w\\x84": [
+  "game/frontend/net_texts.c"
+ ],
+ "Friends need your public": [
+  "game/frontend/net_texts.c"
+ ],
+ "HOST IP": [
+  "game/frontend/net_texts.c"
+ ],
+ "HOST IP is your LAN one:": [
+  "game/frontend/net_texts.c"
+ ],
+ "HOST RACE": [
+  "game/frontend/net_texts.c"
+ ],
+ "Host a race": [
+  "game/frontend/net_texts.c"
+ ],
+ "IP: your router shows it.": [
+  "game/frontend/net_texts.c"
+ ],
+ "Invalid IP. Example: 192.168.1.94": [
+  "game/frontend/net_texts.c"
+ ],
+ "Invitation copied to the clipboard.": [
+  "game/frontend/net_texts.c",
+  "game/frontend/net_texts.c"
+ ],
+ "Is a race open?": [
+  "game/frontend/net_texts.c"
+ ],
+ "Join a race": [
+  "game/frontend/net_texts.c"
+ ],
+ "Join by address": [
+  "game/frontend/net_texts.c"
+ ],
+ "Joined %s's race.": [
+  "game/frontend/net_texts.c",
+  "game/frontend/net_texts.c"
+ ],
+ "Joining %s's race...": [
+  "game/frontend/net_texts.c",
+  "game/frontend/net_texts.c"
+ ],
+ "Kein G\\x84ste-WLAN?": [
+  "game/frontend/net_texts.c"
+ ],
+ "Kein Platz zum Zuschauen.": [
+  "game/frontend/net_texts.c"
+ ],
+ "Keine Adresse: IP oder IP:PORT.": [
+  "game/frontend/net_texts.c"
+ ],
+ "Keine Rennen": [
+  "game/frontend/net_texts.c"
+ ],
+ "Keine Zwischenablage.": [
+  "game/frontend/net_texts.c"
+ ],
+ "Local Network on?": [
+  "game/frontend/net_texts.c"
+ ],
+ "Lokales Netzwerk?": [
+  "game/frontend/net_texts.c"
+ ],
+ "Mit IP verbinden...": [
+  "game/frontend/net_texts.c"
+ ],
+ "Network not available.": [
+  "game/frontend/net_texts.c"
+ ],
+ "Network version": [
+  "game/frontend/net_texts.c"
+ ],
+ "Netzwerk nicht verf\\x81gbar.": [
+  "game/frontend/net_texts.c"
+ ],
+ "Netzwerkversion": [
+  "game/frontend/net_texts.c"
+ ],
+ "Neueste Version laden.": [
+  "game/frontend/net_texts.c"
+ ],
+ "Nichts gefunden:": [
+  "game/frontend/net_texts.c"
+ ],
+ "No clipboard here.": [
+  "game/frontend/net_texts.c"
+ ],
+ "No guest Wi-Fi?": [
+  "game/frontend/net_texts.c"
+ ],
+ "No race at that address.": [
+  "game/frontend/net_texts.c"
+ ],
+ "No races": [
+  "game/frontend/net_texts.c"
+ ],
+ "No room to watch this race.": [
+  "game/frontend/net_texts.c"
+ ],
+ "None found:": [
+  "game/frontend/net_texts.c"
+ ],
+ "Not a key: 16 letters and digits.": [
+  "game/frontend/net_texts.c"
+ ],
+ "Not an address: use IP or IP:PORT.": [
+  "game/frontend/net_texts.c"
+ ],
+ "Ohne eigenen Wagen": [
+  "game/frontend/net_texts.c"
+ ],
+ "On your router, forward": [
+  "game/frontend/net_texts.c"
+ ],
+ "Other version: not let in.": [
+  "game/frontend/net_texts.c"
+ ],
+ "Per Adresse beitreten": [
+  "game/frontend/net_texts.c"
+ ],
+ "Races in your LAN": [
+  "game/frontend/net_texts.c"
+ ],
+ "Rennen beitreten": [
+  "game/frontend/net_texts.c"
+ ],
+ "Rennen er\\x94": [
+  "game/frontend/net_texts.c",
+  "game/frontend/net_texts.c"
+ ],
+ "Rennen in deinem LAN": [
+  "game/frontend/net_texts.c"
+ ],
+ "Rennen konnte nicht er\\x94": [
+  "game/frontend/net_texts.c"
+ ],
+ "Rennen offen. Andere k\\x94nnen beitreten.": [
+  "game/frontend/net_texts.c"
+ ],
+ "Rennen voll. Zuschauen?": [
+  "game/frontend/net_texts.c"
+ ],
+ "SEARCH RACES": [
+  "game/frontend/net_texts.c"
+ ],
+ "Same network?": [
+  "game/frontend/net_texts.c"
+ ],
+ "Selbes Netzwerk?": [
+  "game/frontend/net_texts.c"
+ ],
+ "The host closed the game.": [
+  "game/frontend/net_texts.c"
+ ],
+ "Then pick your car": [
+  "game/frontend/net_texts.c"
+ ],
+ "Type the host's IP first.": [
+  "game/frontend/net_texts.c"
+ ],
+ "Update to the latest.": [
+  "game/frontend/net_texts.c"
+ ],
+ "Verbinde mit %ss Rennen...": [
+  "game/frontend/net_texts.c",
+  "game/frontend/net_texts.c"
+ ],
+ "Verbindung zum Gastgeber verloren.": [
+  "game/frontend/net_texts.c"
+ ],
+ "Watch a race": [
+  "game/frontend/net_texts.c"
+ ],
+ "Windows: private network?": [
+  "game/frontend/net_texts.c"
+ ],
+ "Windows: privates Netzwerk?": [
+  "game/frontend/net_texts.c"
+ ],
+ "Without a car": [
+  "game/frontend/net_texts.c"
+ ],
+ "You choose the track": [
+  "game/frontend/net_texts.c"
+ ],
+ "You left the race.": [
+  "game/frontend/net_texts.c"
+ ],
+ "Your address": [
+  "game/frontend/net_texts.c"
+ ],
+ "ffnet?": [
+  "game/frontend/net_texts.c"
+ ],
+ "hlst die Strecke": [
+  "game/frontend/net_texts.c"
+ ],
+ "in diesem Netzwerk:": [
+  "game/frontend/net_texts.c"
+ ],
+ "on this network:": [
+  "game/frontend/net_texts.c"
+ ],
+ "Benutzer bricht Spiel ab": [
+  "game/frontend/next_segment.c"
+ ],
+ "Connection Lost": [
+  "game/frontend/next_segment.c"
+ ],
+ "End game ?": [
+  "game/frontend/next_segment.c",
+  "game/race/race_menu.c"
+ ],
+ "Spiel beenden ?": [
+  "game/frontend/next_segment.c",
+  "game/race/race_menu.c"
+ ],
+ "User Aborting Game": [
+  "game/frontend/next_segment.c"
+ ],
+ "Verbindung unterbrochen": [
+  "game/frontend/next_segment.c"
+ ],
+ "Waiting for other players": [
+  "game/frontend/next_segment.c"
+ ],
+ "Warte auf andere Spieler": [
+  "game/frontend/next_segment.c"
+ ],
+ "A Type   X Delete": [
+  "game/frontend/pad_keyboard_draw.c"
+ ],
+ "LESS CARS": [
+  "game/frontend/record_conditions.c"
+ ],
+ "MORE CARS": [
+  "game/frontend/record_conditions.c"
+ ],
+ "NITRO EXPLODE": [
+  "game/frontend/record_conditions.c"
+ ],
+ "NO CARS": [
+  "game/frontend/record_conditions.c"
+ ],
+ "NO COPS": [
+  "game/frontend/record_conditions.c"
+ ],
+ "NO FLIP": [
+  "game/frontend/record_conditions.c"
+ ],
+ "Cannot replace system replay": [
+  "game/frontend/replay_box.c"
+ ],
+ "Kann system-weiderholung nicht ersetzen": [
+  "game/frontend/replay_box.c"
+ ],
+ "Replace replay ?": [
+  "game/frontend/replay_box.c"
+ ],
+ "Replay saved": [
+  "game/frontend/replay_box.c"
+ ],
+ "Save replay as": [
+  "game/frontend/replay_box.c"
+ ],
+ "Wiederholung ersetzen ?": [
+  "game/frontend/replay_box.c"
+ ],
+ "Wiederholung gespeichert": [
+  "game/frontend/replay_box.c"
+ ],
+ "Wiederholung speichern als": [
+  "game/frontend/replay_box.c"
+ ],
+ "Highlight laden ?": [
+  "game/frontend/replay_label.c"
+ ],
+ "Load %s %s ?": [
+  "game/frontend/replay_label.c"
+ ],
+ "Load highlight ?": [
+  "game/frontend/replay_label.c"
+ ],
+ "Load replay ?": [
+  "game/frontend/replay_label.c"
+ ],
+ "Wiederholung laden ?": [
+  "game/frontend/replay_label.c"
+ ],
+ "ETAPPE %d": [
+  "game/frontend/results_screen.c",
+  "game/frontend/standings.c"
+ ],
+ "Lunar Springs Raceway": [
+  "game/frontend/results_screen.c"
+ ],
+ "(CHEATS)": [
+  "game/frontend/results_screen.h"
+ ],
+ "Replace game ?": [
+  "game/frontend/save_box.c"
+ ],
+ "Save game as": [
+  "game/frontend/save_box.c"
+ ],
+ "Spiel ersetzen ?": [
+  "game/frontend/save_box.c"
+ ],
+ "Spiel gespeichert": [
+  "game/frontend/save_box.c"
+ ],
+ "Spiel speichern als": [
+  "game/frontend/save_box.c"
+ ],
+ "Console version": [
+  "game/frontend/showcase_variants.c"
+ ],
+ "Mr. Ice": [
+  "game/frontend/tournament.c"
+ ],
+ "Best: %d%s": [
+  "game/frontend/tournament_pick.c"
+ ],
+ "Class A": [
+  "game/frontend/tournament_pick.c"
+ ],
+ "Class B": [
+  "game/frontend/tournament_pick.c"
+ ],
+ "Class C": [
+  "game/frontend/tournament_pick.c"
+ ],
+ "Start again": [
+  "game/frontend/tournament_pick.c"
+ ],
+ "This edition has no tournament": [
+  "game/frontend/tournament_pick.c"
+ ],
+ "tnfs-tournament-variants 1": [
+  "game/frontend/tournament_variants.c"
+ ],
+ "BY %s": [
+  "game/frontend/track_page_glue.c"
+ ],
+ "LENGTH %s": [
+  "game/frontend/track_page_glue.c"
+ ],
+ "SIMDATA/%s/%s": [
+  "game/frontend/track_page_glue.c"
+ ],
+ "Time of day": [
+  "game/frontend/track_page_glue.c"
+ ],
+ "TOURNAMENT - ": [
+  "game/frontend/track_select.c"
+ ],
+ "bsg%d": [
+  "game/frontend/track_select.c"
+ ],
+ "ssg%d": [
+  "game/frontend/track_select.c"
+ ],
+ "1.5 miles": [
+  "game/frontend/track_select_data.h"
+ ],
+ "10.2 km": [
+  "game/frontend/track_select_data.h"
+ ],
+ "15.2 miles": [
+  "game/frontend/track_select_data.h"
+ ],
+ "16.0 miles": [
+  "game/frontend/track_select_data.h"
+ ],
+ "18.1 miles": [
+  "game/frontend/track_select_data.h"
+ ],
+ "2.4 km": [
+  "game/frontend/track_select_data.h"
+ ],
+ "24.1 km": [
+  "game/frontend/track_select_data.h"
+ ],
+ "25.5 km": [
+  "game/frontend/track_select_data.h"
+ ],
+ "28.8 km": [
+  "game/frontend/track_select_data.h"
+ ],
+ "3.0 miles": [
+  "game/frontend/track_select_data.h",
+  "game/frontend/track_select_data.h",
+  "game/frontend/track_select_data.h"
+ ],
+ "4.7 miles": [
+  "game/frontend/track_select_data.h"
+ ],
+ "4.9 km": [
+  "game/frontend/track_select_data.h",
+  "game/frontend/track_select_data.h",
+  "game/frontend/track_select_data.h"
+ ],
+ "5.0 miles": [
+  "game/frontend/track_select_data.h",
+  "game/frontend/track_select_data.h"
+ ],
+ "5.2 miles": [
+  "game/frontend/track_select_data.h",
+  "game/frontend/track_select_data.h"
+ ],
+ "5.7 miles": [
+  "game/frontend/track_select_data.h"
+ ],
+ "6.0 miles": [
+  "game/frontend/track_select_data.h"
+ ],
+ "6.1 miles": [
+  "game/frontend/track_select_data.h"
+ ],
+ "6.4 miles": [
+  "game/frontend/track_select_data.h"
+ ],
+ "7.5 km": [
+  "game/frontend/track_select_data.h"
+ ],
+ "7.9 km": [
+  "game/frontend/track_select_data.h",
+  "game/frontend/track_select_data.h"
+ ],
+ "8.3 km": [
+  "game/frontend/track_select_data.h",
+  "game/frontend/track_select_data.h"
+ ],
+ "9.1 km": [
+  "game/frontend/track_select_data.h"
+ ],
+ "9.5 km": [
+  "game/frontend/track_select_data.h"
+ ],
+ "9.7 km": [
+  "game/frontend/track_select_data.h"
+ ],
+ "Update available: v%s": [
+  "game/frontend/version_footer.c"
+ ],
+ "What PTO E/2 means, the game never says.": [
+  "game/frontend/warrior_page.c"
+ ],
+ ", waiting": [
+  "game/race/ai_manager.c"
+ ],
+ "0<ld": [
+  "game/race/dash_art.c"
+ ],
+ "0<lu": [
+  "game/race/dash_art.c"
+ ],
+ "0>ld": [
+  "game/race/dash_art.c"
+ ],
+ "0>lu": [
+  "game/race/dash_art.c"
+ ],
+ "lap#": [
+  "game/race/hud.c",
+  "game/race/hud.c"
+ ],
+ "Ein spieler mu\\xe1 antworten": [
+  "game/race/race_net.c"
+ ],
+ "Ein spieler mu\\xe1 w\\x84hlen": [
+  "game/race/race_net.c"
+ ],
+ "BUG: init network service FAILED": [
+  "game/race/race_net_games.c"
+ ],
+ "cars in": [
+  "game/race/race_run.c"
+ ],
+ "computer cars": [
+  "game/race/race_run.c"
+ ],
+ "loading picture": [
+  "game/race/race_run.c"
+ ],
+ "palette banks": [
+  "game/race/race_run.c"
+ ],
+ "palettes and dash": [
+  "game/race/race_run.c"
+ ],
+ "ga%d0": [
+  "game/race/track_art.c"
+ ],
+ "0123456789abcdefABCDEF": [
+  "game/race/track_light_file.c",
+  "game/race/track_light_track.c"
+ ],
+ "HELI FRONT": [
+  "game/race/tv_camera.c"
+ ],
+ "HELI SIDE": [
+  "game/race/tv_camera.c"
+ ],
+ "TV FIXED": [
+  "game/race/tv_camera.c"
+ ],
+ "TV PAN": [
+  "game/race/tv_camera.c"
+ ],
+ "FALSCHE RICHTUNG": [
+  "game/race/wrong_way.c"
+ ],
+ "WRONG WAY": [
+  "game/race/wrong_way.c"
+ ],
+ " --manager": [
+  "game/sys/appimage_menu.c"
+ ],
+ "), getenv(": [
+  "game/sys/appimage_menu.c"
+ ],
+ "Mods and settings for Spirited Drive": [
+  "game/sys/appimage_menu.c"
+ ],
+ "Spirited Drive": [
+  "game/sys/appimage_menu.c",
+  "game/sys/game_name.h"
+ ],
+ "Spirited Drive Manager": [
+  "game/sys/appimage_menu.c"
+ ],
+ "spirited-drive-menu": [
+  "game/sys/appimage_menu.c"
+ ],
+ "tnfs-launcher": [
+  "game/sys/appimage_menu.c",
+  "game/sys/manager_start.c"
+ ],
+ "of another size": [
+  "game/sys/art_cache.c"
+ ],
+ " inv": [
+  "game/sys/control_map.c"
+ ],
+ "3D stats": [
+  "game/sys/control_map.c"
+ ],
+ "Analog steering": [
+  "game/sys/control_map.c"
+ ],
+ "Axis %d%s%s": [
+  "game/sys/control_map.c"
+ ],
+ "Button %d": [
+  "game/sys/control_map.c"
+ ],
+ "Gear down": [
+  "game/sys/control_map.c",
+  "game/sys/port_controls.c"
+ ],
+ "Gear up": [
+  "game/sys/control_map.c",
+  "game/sys/port_controls.c"
+ ],
+ "Hat %d": [
+  "game/sys/control_map.c"
+ ],
+ "Hat %d %s": [
+  "game/sys/control_map.c"
+ ],
+ "Left X": [
+  "game/sys/control_map.c"
+ ],
+ "Left Y": [
+  "game/sys/control_map.c"
+ ],
+ "Look back": [
+  "game/sys/control_map.c",
+  "game/sys/port_controls.c"
+ ],
+ "Next car view": [
+  "game/sys/control_map.c"
+ ],
+ "Previous car view": [
+  "game/sys/control_map.c"
+ ],
+ "Right X": [
+  "game/sys/control_map.c"
+ ],
+ "Right Y": [
+  "game/sys/control_map.c"
+ ],
+ "Rival markers": [
+  "game/sys/control_map.c"
+ ],
+ "Steer left": [
+  "game/sys/control_map.c",
+  "game/sys/port_controls.c"
+ ],
+ "Steer right": [
+  "game/sys/control_map.c",
+  "game/sys/port_controls.c"
+ ],
+ "Top row": [
+  "game/sys/control_map.c"
+ ],
+ "(the image's root)": [
+  "game/sys/data_copy.c"
+ ],
+ "go deeper than": [
+  "game/sys/data_copy.c",
+  "game/sys/data_copy.c"
+ ],
+ "move aside": [
+  "game/sys/data_copy.c"
+ ],
+ "move into place": [
+  "game/sys/data_copy.c"
+ ],
+ ".spirited-drive": [
+  "game/sys/data_folder.h"
+ ],
+ " differs from the one on the PC Special Edition CD": [
+  "game/sys/dialog_text.c"
+ ],
+ " is not the PC Special Edition build": [
+  "game/sys/dialog_text.c"
+ ],
+ "CD or folder...": [
+  "game/sys/dialog_text.h"
+ ],
+ "CD or folder\\xe2\\x80\\xa6": [
+  "game/sys/dialog_text.h"
+ ],
+ "Choose again": [
+  "game/sys/dialog_text.h"
+ ],
+ "Customize Spirited Drive, Miscellaneous, Updates and statistics.": [
+  "game/sys/dialog_text.h"
+ ],
+ "ISO image...": [
+  "game/sys/dialog_text.h"
+ ],
+ "ISO image\\xe2\\x80\\xa6": [
+  "game/sys/dialog_text.h"
+ ],
+ "Other folder": [
+  "game/sys/dialog_text.h"
+ ],
+ "Other image": [
+  "game/sys/dialog_text.h"
+ ],
+ "Ready to drive!": [
+  "game/sys/dialog_text.h"
+ ],
+ "Use anyway": [
+  "game/sys/dialog_text.h"
+ ],
+ "\"%.40s\" is not an edition's id": [
+  "game/sys/edition_file.c"
+ ],
+ "That edition comes from a mod: duplicate it to change it": [
+  "game/sys/edition_store.c"
+ ],
+ "That is not an edition's id": [
+  "game/sys/edition_store.c"
+ ],
+ "The edition could not be deleted": [
+  "game/sys/edition_store.c"
+ ],
+ "The edition could not be saved": [
+  "game/sys/edition_store.c",
+  "game/sys/edition_store.c"
+ ],
+ "The edition is too long to save": [
+  "game/sys/edition_store.c"
+ ],
+ "The standard edition could not be put back": [
+  "game/sys/edition_store.c"
+ ],
+ "There is no such edition": [
+  "game/sys/edition_store.c"
+ ],
+ "Too many editions with that name": [
+  "game/sys/edition_store.c"
+ ],
+ "0123456789ABCDEF": [
+  "game/sys/file_url.c"
+ ],
+ "button 1": [
+  "game/sys/joystick.c"
+ ],
+ "button 2": [
+  "game/sys/joystick.c"
+ ],
+ "<user>%s": [
+  "game/sys/log_path.c"
+ ],
+ "--managed-updates": [
+  "game/sys/manager_start.c"
+ ],
+ "../MacOS/tnfs-launcher": [
+  "game/sys/manager_start.c"
+ ],
+ ".app/Contents/Resources/": [
+  "game/sys/manager_start.c"
+ ],
+ "too long": [
+  "game/sys/mod_set.c"
+ ],
+ "\"%.40s\" is not a mod's id": [
+  "game/sys/mod_store.c",
+  "game/sys/mod_store.c",
+  "game/sys/mod_store.c"
+ ],
+ ", its files changed": [
+  "game/sys/mod_store.c"
+ ],
+ "a tournament": [
+  "game/sys/mod_store.c"
+ ],
+ "an edition": [
+  "game/sys/mod_store.c"
+ ],
+ "0123456789abcdef": [
+  "game/sys/port_extras.c"
+ ],
+ "As you remember it, not as it was. Yours to tune.": [
+  "game/sys/port_profile.c"
+ ],
+ "Factory spec, recalls done.": [
+  "game/sys/port_profile.c"
+ ],
+ "Original block, modern running gear.": [
+  "game/sys/port_profile.c"
+ ],
+ "Original paint, new bearings.": [
+  "game/sys/port_profile.c"
+ ],
+ "Restomod '26": [
+  "game/sys/port_profile.c"
+ ],
+ "Restored '96": [
+  "game/sys/port_profile.c"
+ ],
+ "Same look, widescreen, up to 144 Hz.": [
+  "game/sys/port_profile.c"
+ ],
+ "Stock '96": [
+  "game/sys/port_profile.c"
+ ],
+ "saved this session": [
+  "game/sys/race_records_tracks.c"
+ ],
+ "circuit-masters": [
+  "game/sys/tournament_file.c"
+ ],
+ "dust-devil-rally": [
+  "game/sys/tournament_file.c"
+ ],
+ "That picture cannot be used as a card": [
+  "game/sys/tournament_store.c"
+ ],
+ "That tournament cannot be changed": [
+  "game/sys/tournament_store.c",
+  "game/sys/tournament_store.c",
+  "game/sys/tournament_store.c"
+ ],
+ "That tournament cannot be deleted": [
+  "game/sys/tournament_store.c"
+ ],
+ "That tournament comes from a mod: copy it to change it": [
+  "game/sys/tournament_store.c"
+ ],
+ "The picture could not be removed": [
+  "game/sys/tournament_store.c"
+ ],
+ "The picture could not be saved": [
+  "game/sys/tournament_store.c"
+ ],
+ "The tournament could not be deleted": [
+  "game/sys/tournament_store.c"
+ ],
+ "The tournament could not be saved": [
+  "game/sys/tournament_store.c",
+  "game/sys/tournament_store.c"
+ ],
+ "The tournament is too long to save": [
+  "game/sys/tournament_store.c"
+ ],
+ "There is no such tournament": [
+  "game/sys/tournament_store.c",
+  "game/sys/tournament_store.c"
+ ],
+ " (hidden)": [
+  "game/viewer/drive_ghost.c"
+ ],
+ "SIMDATA/DASH/": [
+  "game/viewer/drive_hud_load.c"
+ ],
+ "SIMDATA/GDASH/": [
+  "game/viewer/drive_hud_load.c"
+ ],
+ "SIMDATA/MISC/": [
+  "game/viewer/drive_hud_load.c",
+  "game/viewer/drive_hud_load.c",
+  "game/viewer/drive_smoke.c"
+ ],
+ "no pose": [
+  "game/viewer/drive_interp.c"
+ ],
+ "snapped: ": [
+  "game/viewer/drive_interp.c"
+ ],
+ "snapped: %s": [
+  "game/viewer/drive_interp.c"
+ ],
+ " and the road's tunnels": [
+  "game/viewer/drive_light.c"
+ ],
+ "node %u": [
+  "game/viewer/drive_light.c"
+ ],
+ "light: file": [
+  "game/viewer/drive_light_edit_text.c"
+ ],
+ "  (a hall: lit by its lamps)": [
+  "game/viewer/drive_light_night.c"
+ ],
+ "  (a step of the mouth's gradient)": [
+  "game/viewer/drive_light_night.c"
+ ],
+ "  (this zone's own)": [
+  "game/viewer/drive_light_night.c"
+ ],
+ "LIGHT EDIT  %s%c  node %u of %u": [
+  "game/viewer/drive_light_night.c"
+ ],
+ "scene tone: none": [
+  "game/viewer/drive_light_night.c"
+ ],
+ "street lamp: none": [
+  "game/viewer/drive_light_night.c"
+ ],
+ "every car": [
+  "game/viewer/drive_palette.c"
+ ],
+ "lit brake light": [
+  "game/viewer/drive_palette.c"
+ ],
+ "one car": [
+  "game/viewer/drive_palette.c"
+ ],
+ "position light": [
+  "game/viewer/drive_palette.c"
+ ],
+ "reversing light": [
+  "game/viewer/drive_palette.c"
+ ],
+ "TNFS drive": [
+  "game/viewer/drive_run.c"
+ ],
+ "snapped: 00513e60": [
+  "game/viewer/drive_run.c"
+ ],
+ "snapped: restart": [
+  "game/viewer/drive_run.c"
+ ],
+ "coast:%u:%u": [
+  "game/viewer/drive_run_shot.c"
+ ],
+ "neutral:%u:%u": [
+  "game/viewer/drive_run_shot.c"
+ ],
+ "copied: brightness (node)": [
+  "game/viewer/light_edit.c"
+ ],
+ "going on": [
+  "game/viewer/light_edit.c"
+ ],
+ "no clipboard here": [
+  "game/viewer/light_edit.c"
+ ],
+ "Perspective correction %s  filter %s  fog %s": [
+  "game/viewer/race_stats.c"
+ ],
+ "Refresh %d Hz  interp %s": [
+  "game/viewer/race_stats.c"
+ ],
+ "Render %dx%d  %s": [
+  "game/viewer/race_stats.c"
+ ],
+ "View %d segments": [
+  "game/viewer/race_stats.c"
+ ],
+ "a replay": [
+  "game/viewer/replay_mode.c"
+ ],
+ "FF >>": [
+  "game/viewer/replay_vhs.c"
+ ],
+ "PAUSE |": [
+  "game/viewer/replay_vhs.c"
+ ],
+ "PLAY >": [
+  "game/viewer/replay_vhs.c",
+  "game/viewer/replay_vhs.c"
+ ],
+ "REW <<": [
+  "game/viewer/replay_vhs.c"
+ ],
+ "TNFS track viewer": [
+  "game/viewer/track_fly.c"
+ ],
+ "look and records": [
+  "game/viewer/track_viewer.c"
+ ],
+ "replay conditions (recorded)": [
+  "game/viewer/track_viewer.c"
+ ],
+ "replay extras (now)": [
+  "game/viewer/track_viewer.c"
+ ],
+ "replay extras (recorded)": [
+  "game/viewer/track_viewer.c"
+ ],
+ "replay mode": [
+  "game/viewer/track_viewer.c"
+ ],
+ " (the player's)": [
+  "game/viewer/track_viewer_cars.c"
+ ],
+ ", as the player's now": [
+  "game/viewer/track_viewer_cars.c"
+ ],
+ "palette rows": [
+  "game/viewer/view_light_tables.c"
+ ],
+ "TNFS asset viewer": [
+  "game/viewer/viewer_main.c"
+ ]
+}
